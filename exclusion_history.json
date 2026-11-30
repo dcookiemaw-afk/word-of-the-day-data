@@ -3,60 +3,70 @@
     "amity",
     "jubilation",
     "phronesis",
-    "melancholy"
+    "melancholy",
+    "fellowship"
   ],
   "Spanish": [
     "camaraderia",
     "regocijo",
     "mesura",
-    "nostalgia"
+    "nostalgia",
+    "solidaridad"
   ],
   "French": [
     "camaraderie",
     "allégresse",
     "discernement",
-    "attendrissement"
+    "attendrissement",
+    "solidarité"
   ],
   "German": [
     "verbundenheit",
     "Erntefreude",
     "Weltanschauung",
-    "sehnsucht"
+    "sehnsucht",
+    "Gemeinschaft"
   ],
   "Japanese": [
     "kizuna",
     "hōnen",
     "eichi",
-    "setsunasa"
+    "setsunasa",
+    "nakama"
   ],
   "Italian": [
     "affinita",
     "esultanza",
     "giudizio",
-    "commozione"
+    "commozione",
+    "solidarietà"
   ],
   "Chinese": [
     "ganqing",
     "fengshou",
     "zheshi",
-    "gandong"
+    "gandong",
+    "tuanjie"
   ],
   "Korean": [
     "jeong",
     "pungsong",
     "cheolhak",
-    "seorseorham"
+    "seorseorham",
+    "dongji"
   ],
   "Khmer": [
     "santifap",
     "borabor",
     "phea-sa-vada",
-    "sok_sacheat"
+    "sok_sacheat",
+    "samakkhi"
   ],
   "Afrikaans": [
     "saamhorigheid",
     "oesvreugde",
     "wysbegeerte",
-    "angs"
+    "angs",
+    "byeenkoms"
   ]
 }

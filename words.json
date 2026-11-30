@@ -2,103 +2,103 @@
   "words": [
     {
       "language": "English",
-      "word": "melancholy",
-      "meaning": "A deep, pensive, and long-lasting sadness",
+      "word": "fellowship",
+      "meaning": "Friendly association, companionship, or the shared experience of people with similar interests.",
       "type": "Noun",
       "type_in_language": "noun",
-      "phonetic": "[ˈmɛlənˌkɒli]",
-      "sentence1": "She felt a quiet melancholy as the autumn leaves began to fall (She felt a quiet melancholy as the autumn leaves began to fall).",
-      "sentence2": "The old photograph filled him with a sweet melancholy (The old photograph filled him with a sweet melancholy)."
+      "phonetic": "[ˈfɛloʊʃɪp]",
+      "sentence1": "Dey enjoy da warm fellowship ov dair close neighborhood group in da evenings. (They enjoy the warm fellowship of their close neighborhood group in da evenings.)",
+      "sentence2": "Good fellowship helps to strengthen community bonds across different generations. (Good fellowship helps to strengthen community bonds across different generations.)"
     },
     {
       "language": "Spanish",
-      "word": "nostalgia",
-      "meaning": "A sentimental longing or affectionate yearning for the past",
+      "word": "solidaridad",
+      "meaning": "Unity or agreement of feeling or action, especially among individuals with a common interest.",
       "type": "Noun",
       "type_in_language": "sustantivo",
-      "phonetic": "[nosˈtal.xja]",
-      "sentence1": "Escuchar esa canción vieja me trajo mucha nostalgia (Listening to that old song brought me a lot of nostalgia).",
-      "sentence2": "Había una nota de nostalgia en su voz al recordar su infancia (There was a note of nostalgia in his voice when remembering his childhood)."
+      "phonetic": "[soliðaɾiˈðað]",
+      "sentence1": "La solidaridad entre los vecinos es fundamental para superar momentos dificiles. (Solidarity among neighbors is essential to overcome difficult times.)",
+      "sentence2": "Demostraron gran solidaridad cuando ayudaron a la familia afectada. (They showed great solidarity when they helped the affected family.)"
     },
     {
       "language": "French",
-      "word": "attendrissement",
-      "meaning": "A feeling of tenderness or being touched emotionally",
+      "word": "solidarité",
+      "meaning": "Mutual support within a group, a sense of unity and connection between people.",
       "type": "Noun",
       "type_in_language": "nom",
-      "phonetic": "[atɑ̃dʁismɑ̃]",
-      "sentence1": "Un sentiment d'attendrissement l'envahit en voyant le petit chaton (A feeling of tenderness overcame him upon seeing the little kitten).",
-      "sentence2": "Elle regardait son grand-père avec un sourire d'attendrissement (She looked at her grandfather with a smile of tenderness)."
+      "phonetic": "[sɔlidaʁite]",
+      "sentence1": "La solidarité entre amis est essentielle pendant les periodes difficiles. (Solidarity among friends is essential during difficult times.)",
+      "sentence2": "Ils ont montre une grande solidarité pour leur nouveau voisin. (They showed great solidarity for their new neighbor.)"
     },
     {
       "language": "German",
-      "word": "sehnsucht",
-      "meaning": "An intense longing or yearning for a person, place, or feeling",
+      "word": "Gemeinschaft",
+      "meaning": "A group of people living in the same place or having a particular characteristic in common, fostering deep connection.",
       "type": "Noun",
       "type_in_language": "Nomen",
-      "phonetic": "[ˈzeːnˌzʊxt]",
-      "sentence1": "Er spürte eine tiefe Sehnsucht nach seiner Heimat (He felt a deep yearning for his homeland).",
-      "sentence2": "Ihre Augen waren voller Sehnsucht, als sie in die Ferne blickte (Her eyes were full of longing as she looked into the distance)."
+      "phonetic": "[ɡəˈmaɪnʃaft]",
+      "sentence1": "Die enge Gemeinschaft feierte das Sommerfest zusammen im Park. (The close community celebrated the summer festival together in the park.)",
+      "sentence2": "In dieser Gemeinschaft findet jeder neue Buerger sofort Anschluss. (In this community, every new citizen immediately finds connection.)"
     },
     {
       "language": "Japanese",
-      "word": "setsunasa",
-      "meaning": "A poignant, bittersweet sadness or painful yearning in the heart",
+      "word": "nakama",
+      "meaning": "A companion, circle of close friends, or soulmate whom you consider almost like family.",
       "type": "Noun",
       "type_in_language": "meishi",
-      "phonetic": "[se̞tsu̥na̠sa̠]",
-      "sentence1": "Kono uta wa mune ni setsunasa o kanji saseru (This song makes one feel a poignant sadness in the chest).",
-      "sentence2": "Kare no kōkai no naka ni setsunasa ga atta (There was a bittersweet yearning amidst his regret)."
+      "phonetic": "[nakama]",
+      "sentence1": "Karera wa totemo taisetsu na nakama desu. (They are very precious companions.)",
+      "sentence2": "Shigoto no ato de nakama to issho ni gohan o tabemashita. (I ate dinner together with my friends after work.)"
     },
     {
       "language": "Italian",
-      "word": "commozione",
-      "meaning": "A deep emotional stirring, moving emotion, or touch of sentiment",
+      "word": "solidarietà",
+      "meaning": "Mutual agreement and support, a deep social connection based on shared interests.",
       "type": "Noun",
       "type_in_language": "sostantivo",
-      "phonetic": "[kommoˈtsjoːne]",
-      "sentence1": "Gli occhi le si inumidirono per la commozione (Her eyes watered with emotion).",
-      "sentence2": "Il suo discorso ha suscitato grande commozione tra il pubblico (His speech stirred great emotion among the audience)."
+      "phonetic": "[solidarjeˈta]",
+      "sentence1": "La solidarieta tra amici rende ogni difficolta piu leggera. (Solidarity among friends makes every difficulty lighter.)",
+      "sentence2": "Hanno dimostrato grande solidarieta accogliendo i nuovi arrivati. (They showed great solidarity by welcoming the newcomers.)"
     },
     {
       "language": "Chinese",
-      "word": "gandong",
-      "meaning": "Deeply moved, touched, or emotionally stirred",
-      "type": "Adjective",
-      "type_in_language": "xingrongci",
-      "phonetic": "[ɡàn.dóŋ]",
-      "sentence1": "Ta de hua rang wo hen gandong (What she said made me very moved).",
-      "sentence2": "Zhege gushi jianzhi ling ren gandong (This story is simply touching)."
+      "word": "tuanjie",
+      "meaning": "To unite, rally, or stand together in close harmony and connection.",
+      "type": "Verb",
+      "type_in_language": "dongci",
+      "phonetic": "[twán.tɕjě]",
+      "sentence1": "Women yao tuanjie yiqi lai bangzhu zhege shequ. (We must unite together to help this community.)",
+      "sentence2": "Tuanjie de liliang shi wuqian de. (The power of unity is invincible.)"
     },
     {
       "language": "Korean",
-      "word": "seorseorham",
-      "meaning": "A feeling of slight disappointment, emotional coldness, or emptiness",
+      "word": "dongji",
+      "meaning": "A comrade or companion who shares the same goal, journey, or close bond.",
       "type": "Noun",
       "type_in_language": "myeongsa",
-      "phonetic": "[sʌ̹sʌ̹u̯lɦa̠m]",
-      "sentence1": "Chinguga nae illak-eul sibeochaeseo seorseorham-i deul-eotda (I felt a bit hurt and disappointed when my friend ignored my message).",
-      "sentence2": "Geu mal-eun naege keun seorseorham-eul namgillaeji anhassda (Those words left a subtle sting of disappointment in me)."
+      "phonetic": "[toŋdʑi]",
+      "sentence1": "Geu wa nanun oraen sigan-ui dultteun dongji-ida. (He and I are longtime excited comrades.)",
+      "sentence2": "Uri modu neun haman-ui tteut-eul pum-eun dongji ida. (All of us are comrades sharing the same aspiration.)"
     },
     {
       "language": "Khmer",
-      "word": "sok_sacheat",
-      "meaning": "A state of emotional grief, sorrow, or heavy-hearted sadness",
+      "word": "samakkhi",
+      "meaning": "Solidarity, unity, harmony, and close friendly cooperation among people.",
       "type": "Noun",
-      "type_in_language": "kanam",
-      "phonetic": "[sok saˈciət]",
-      "sentence1": "Koan-neak ban chol-job knong kar sok_sacheat yureuy (She experienced deep sorrow for a long time).",
-      "sentence2": "Kbar-chnanh robos koan-neak ban banh-jenh ampi sok_sacheat (His facial expression revealed a deep heartache)."
+      "type_in_language": "nam",
+      "phonetic": "[samɑkːhi]",
+      "sentence1": "Samakkhi knong kromh chuoyrobchuob keou phaoh. (Unity within the group helps overcome all obstacles.)",
+      "sentence2": "Puokke mean samakkhi la-or nas nateu knong phum. (They have very good solidarity living in the village.)"
     },
     {
       "language": "Afrikaans",
-      "word": "angs",
-      "meaning": "Anxiety, fear, or profound uneasy dread",
+      "word": "byeenkoms",
+      "meaning": "A gathering or assembly that brings friends and community members together for connection.",
       "type": "Noun",
       "type_in_language": "selfstandige naamwoord",
-      "phonetic": "[aŋs]",
-      "sentence1": "Sy het 'n gevoel van diep angs voor die eksamen gehad (She felt a sense of deep anxiety before the exam).",
-      "sentence2": "Die donker storm het by hom groot angs veroorsaak (The dark storm caused great anxiety within him)."
+      "phonetic": "[ˈbəiənkɔms]",
+      "sentence1": "Die maandelikse byeenkoms versterk die bande tussen bure. (The monthly gathering strengthens the bonds between neighbors.)",
+      "sentence2": "Almal het die gesellige byeenkoms in die tuin geniet. (Everyone enjoyed the cozy gathering in the garden.)"
     }
   ]
 }
