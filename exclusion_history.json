@@ -5,7 +5,8 @@
     "phronesis",
     "melancholy",
     "fellowship",
-    "bounty"
+    "bounty",
+    "euphoria"
   ],
   "Spanish": [
     "camaraderia",
@@ -13,7 +14,8 @@
     "mesura",
     "nostalgia",
     "solidaridad",
-    "albricia"
+    "albricia",
+    "melancolía"
   ],
   "French": [
     "camaraderie",
@@ -21,7 +23,8 @@
     "discernement",
     "attendrissement",
     "solidarité",
-    "gaieté"
+    "gaieté",
+    "nostalgie"
   ],
   "German": [
     "verbundenheit",
@@ -29,7 +32,8 @@
     "Weltanschauung",
     "sehnsucht",
     "Gemeinschaft",
-    "Gedeihen"
+    "Gedeihen",
+    "Wonne"
   ],
   "Japanese": [
     "kizuna",
@@ -37,7 +41,8 @@
     "eichi",
     "setsunasa",
     "nakama",
-    "houjo"
+    "houjo",
+    "aishō"
   ],
   "Italian": [
     "affinita",
@@ -45,7 +50,8 @@
     "giudizio",
     "commozione",
     "solidarietà",
-    "ubertà"
+    "ubertà",
+    "allegria"
   ],
   "Chinese": [
     "ganqing",
@@ -53,7 +59,8 @@
     "zheshi",
     "gandong",
     "tuanjie",
-    "shengshi"
+    "shengshi",
+    "xǐyuè"
   ],
   "Korean": [
     "jeong",
@@ -61,7 +68,8 @@
     "cheolhak",
     "seorseorham",
     "dongji",
-    "hwanhui"
+    "hwanhui",
+    "seulpeum"
   ],
   "Khmer": [
     "santifap",
@@ -69,7 +77,8 @@
     "phea-sa-vada",
     "sok_sacheat",
     "samakkhi",
-    "soryor"
+    "soryor",
+    "satep"
   ],
   "Afrikaans": [
     "saamhorigheid",
@@ -77,6 +86,7 @@
     "wysbegeerte",
     "angs",
     "byeenkoms",
-    "vrugbaarheid"
+    "vrugbaarheid",
+    "geluk"
   ]
 }

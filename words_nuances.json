@@ -2,11 +2,11 @@
   "nuances": [
     {
       "language": "English",
-      "title": "Discrete vs Discreet",
+      "title": "Farther vs Further",
       "type": "Word Comparison",
-      "meaning": "Discrete means separate and distinct, while discreet means careful, prudent, and circumspect in one's speech or actions.",
-      "nuance_explanation": "Although they sound identical, the placement of the 'e' completely shifts the meaning from individuality to secrecy. Think of 'discreet' as having an extra 'e' tucked away privately, keeping things hidden.",
-      "example_usage": "She made discreet inquiries about the new job opening to ensure her current boss wouldn't find out."
+      "meaning": "Farther refers to physical distance, while further refers to metaphorical, figurative, or abstract distance and extent.",
+      "nuance_explanation": "Though often used interchangeably in casual speech, strict linguistic convention separates them by tangibility. Use 'farther' when you can literally measure the space with a ruler, and 'further' when discussing degrees, time, or depth.",
+      "example_usage": "We need to drive farther down the highway to reach the campsite, and we should discuss this matter further once we arrive."
     }
   ]
 }
