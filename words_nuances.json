@@ -2,11 +2,11 @@
   "nuances": [
     {
       "language": "English",
-      "title": "Farther vs Further",
+      "title": "Continuous vs Continual",
       "type": "Word Comparison",
-      "meaning": "Farther refers to physical distance, while further refers to metaphorical, figurative, or abstract distance and extent.",
-      "nuance_explanation": "Though often used interchangeably in casual speech, strict linguistic convention separates them by tangibility. Use 'farther' when you can literally measure the space with a ruler, and 'further' when discussing degrees, time, or depth.",
-      "example_usage": "We need to drive farther down the highway to reach the campsite, and we should discuss this matter further once we arrive."
+      "meaning": "'Continuous' describes an unbroken, nonstop duration without pause, while 'continual' refers to actions or events that occur repeatedly over time with brief interruptions in between.",
+      "nuance_explanation": "Speakers often complain of 'continuous interruptions,' but an interruption by definition breaks continuity, making 'continual' the precise descriptor. Use 'continuous' strictly for seamless, ceaseless states like running water or an uninterrupted hum.",
+      "example_usage": "Although the team maintained continuous surveillance throughout the night, their briefing was delayed by continual phone notifications."
     }
   ]
 }
