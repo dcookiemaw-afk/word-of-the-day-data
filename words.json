@@ -2,103 +2,103 @@
   "words": [
     {
       "language": "English",
-      "word": "kinship",
+      "word": "sagacity",
+      "meaning": "The quality of being sagacious; mental discernment and good judgment.",
       "type": "Noun",
       "type_in_language": "Noun",
-      "phonetic": "[ˈkɪnʃɪp]",
-      "meaning": "A feeling of close connection, shared affinity, or relationship based on mutual understanding.",
-      "sentence1": "She felt an immediate kinship with the travelers who shared her deep appreciation for solitude. (She felt an immediate kinship with the travelers who shared her deep appreciation for solitude.)",
-      "sentence2": "Their shared experiences during the project forged a lasting kinship among the entire team. (Their shared experiences during the project forged a lasting kinship among the entire team.)"
+      "phonetic": "[səˈɡæsɪti]",
+      "sentence1": "His political sagacity guided the nation through turbulent times. (His political sagacity guided the nation through turbulent times.)",
+      "sentence2": "She approached the complex problem with remarkable sagacity. (She approached the complex problem with remarkable sagacity.)"
     },
     {
       "language": "Spanish",
-      "word": "amistad",
+      "word": "prudencia",
+      "meaning": "The ability to govern and discipline oneself by the use of reason; wisdom and caution.",
       "type": "Noun",
-      "type_in_language": "sustantivo",
-      "phonetic": "[amisˈtað]",
-      "meaning": "A close bond or mutual affection between people; friendship.",
-      "sentence1": "Nuestra amistad crecio con cada ano que pasamos trabajando juntos. (Our friendship grew with each year we spent working together.)",
-      "sentence2": "Ella valora la amistad sincera por encima de cualquier riqueza material. (She values sincere friendship above any material wealth.)"
+      "type_in_language": "Sustantivo",
+      "phonetic": "[pɾuˈðen.sja]",
+      "sentence1": "La prudencia es la madre de la ciencia. (Prudence is the mother of science.)",
+      "sentence2": "Actuó con mucha prudencia ante la difícil situación. (He acted with great prudence in the face of the difficult situation.)"
     },
     {
       "language": "French",
-      "word": "amitie",
+      "word": "sagesse",
+      "meaning": "The quality of having experience, knowledge, and good judgment; the soundness of an action or decision.",
       "type": "Noun",
-      "type_in_language": "nom feminin",
-      "phonetic": "[amiˈtje]",
-      "meaning": "A feeling of mutual affection, intimacy, and trust between persons; friendship.",
-      "sentence1": "Une veritable amitie resiste a l'epreuve du temps et a la distance. (A true friendship withstands the test of time and distance.)",
-      "sentence2": "Ils ont tisse des liens d'amitie des leur premiere rencontre a l'universite. (They forged bonds of friendship from their very first meeting at university.)"
+      "type_in_language": "Nom",
+      "phonetic": "[sa.ʒɛs]",
+      "sentence1": "Les conseils du vieil homme respiraient la sagesse. (The old man's advice breathed wisdom.)",
+      "sentence2": "Il faut beaucoup de sagesse pour accepter ce qu'on ne peut changer. (It takes a lot of wisdom to accept what one cannot change.)"
     },
     {
       "language": "German",
-      "word": "Freundschaft",
+      "word": "Weisheit",
+      "meaning": "The quality of having experience, knowledge, and good judgment; wisdom.",
       "type": "Noun",
-      "type_in_language": "Substantiv",
-      "phonetic": "[ˈfʁɔʏntʃaft]",
-      "meaning": "A relationship of mutual affection, trust, and intimate bond between people.",
-      "sentence1": "Eine aufrichtige Freundschaft gibt uns Kraft in schwierigen Lebensphasen. (A sincere friendship gives us strength in difficult phases of life.)",
-      "sentence2": "Zwischen den beiden Nachbarn entstand uber viele Jahre eine tiefe Freundschaft. (Over many years, a deep friendship developed between the two neighbors.)"
+      "type_in_language": "Nomen",
+      "phonetic": "[ˈvaɪshaɪt]",
+      "sentence1": "Alte Bücher sind voller Weisheit und Geschichte. (Old books are full of wisdom and history.)",
+      "sentence2": "Mit dem Alter kommt oft auch die Weisheit. (With age often comes wisdom.)"
     },
     {
       "language": "Japanese",
-      "word": "yuujou",
+      "word": "tetsugaku",
+      "meaning": "The study of the fundamental nature of knowledge, reality, and existence; philosophy.",
       "type": "Noun",
-      "type_in_language": "meishi",
-      "phonetic": "[jɯːd͡ʑoː]",
-      "meaning": "Friendship; a warm bond and mutual affection between friends.",
-      "sentence1": "Karera no yuujou wa donna konnan ni mo taeru koto ga dekita. (Their friendship was able to withstand any hardship.)",
-      "sentence2": "Nagai saigetsu ga sugitemo, futari no yuujou wa kesshite kawaranai. (Even though many years pass, the friendship between the two never changes.)"
+      "type_in_language": "Meishi",
+      "phonetic": "[tet.su.ɡa.ku]",
+      "sentence1": "Kare wa daigaku de tetsugaku o senkou shita. (He majored in philosophy at university.)",
+      "sentence2": "Sono tetsugaku wa kōdō ni mo arawareteiru. (That philosophy is also reflected in his actions.)"
     },
     {
       "language": "Italian",
-      "word": "amicizia",
+      "word": "sapienza",
+      "meaning": "Deep knowledge and insight combined with practical wisdom; learning.",
       "type": "Noun",
-      "type_in_language": "sostantivo",
-      "phonetic": "[amiˈtʃiːtsja]",
-      "meaning": "A bond of mutual affection and friendly relation between people.",
-      "sentence1": "La nostra amicizia e fondata sul rispetto reciproco e sulla fiducia reciproca. (Our friendship is founded on mutual respect and mutual trust.)",
-      "sentence2": "Un gesto gentile puo essere l'inizio di una lunga e profonda amicizia. (A kind gesture can be the beginning of a long and deep friendship.)"
+      "type_in_language": "Sostantivo",
+      "phonetic": "[saˈpjɛn.tsa]",
+      "sentence1": "La sapienza degli anziani è un tesoro prezioso per i giovani. (The wisdom of the elders is a precious treasure for the young.)",
+      "sentence2": "Leggere libri antichi accresce la nostra sapienza. (Reading ancient books increases our wisdom.)"
     },
     {
       "language": "Chinese",
-      "word": "youyi",
+      "word": "zhexue",
+      "meaning": "The study of general and fundamental problems concerning matters such as existence, knowledge, and values; philosophy.",
       "type": "Noun",
-      "type_in_language": "mingci",
-      "phonetic": "[joʊ̯˨˩˦.i˥˩]",
-      "meaning": "Friendship; close and warm relations between individuals or groups.",
-      "sentence1": "Tamende shenhou youyi jingdeshou shijian he juli de kaoyan. (Their profound friendship can withstand the test of time and distance.)",
-      "sentence2": "Zheci luxing rang women jianli qi zhenzhi de youyi. (This trip allowed us to build a sincere friendship.)"
+      "type_in_language": "Mingci",
+      "phonetic": "[ʐɤ̌.ɕɥě]",
+      "sentence1": "Zhongguo gudai you zhe feichang richu de zhexue sixiang. (Ancient China had very rich philosophical thought.)",
+      "sentence2": "Tade shenghuo zhexue shi shishunran. (His life philosophy is to let nature take its course.)"
     },
     {
       "language": "Korean",
-      "word": "ujeong",
+      "word": "jihye",
+      "meaning": "The ability to think and act utilizing knowledge, experience, understanding, and common sense; wisdom.",
       "type": "Noun",
-      "type_in_language": "myeongsa",
-      "phonetic": "[ud͡ʑʌ̹ŋ]",
-      "meaning": "Friendship; mutual warm sentiment, loyalty, and affection between people.",
-      "sentence1": "Geudeurui jinjonghan ujeongeun oraen sewori heulleodo byeonhaji anatda. (Their true friendship did not change even after long years passed.)",
-      "sentence2": "Eoryeoun sigireul hamkke gyeonyeonaemyeo dandanhan ujeongeul ssahatda. (Enduring difficult times together, they built a solid friendship.)"
+      "type_in_language": "Myeongsa",
+      "phonetic": "[tɕi.hje]",
+      "sentence1": "Urieneun i munjeonghae gyeolhabhal jihye-ga pil-yohada. (We need wisdom to solve this problem.)",
+      "sentence2": "Geuui yaegienun sal-ui jihye-ga damgyeojissda. (His story contains the wisdom of life.)"
     },
     {
       "language": "Khmer",
-      "word": "mittapheap",
+      "word": "panya",
+      "meaning": "Wisdom, intellect, or spiritual insight derived from deep understanding and study.",
       "type": "Noun",
-      "type_in_language": "neam",
-      "phonetic": "[mɨt.tʰaʔ.pʰiəp]",
-      "meaning": "Friendship; state of companionship and mutual friendly bond.",
-      "sentence1": "Mittapheap pit brakat nung nov tang nov pel del yeung chuob kar lum-bak. (True friendship will still remain when we encounter difficulties.)",
-      "sentence2": "Kromeyoeung ban bangkoet mittapheap laor cheamoy knea nov sala rian. (Our group established a good friendship with each other at school.)"
+      "type_in_language": "Nam-vichea",
+      "phonetic": "[pɑn.jiə]",
+      "sentence1": "Kar ark-ara cheuvouy roos-roul panya knong koun-chet. (Meditation helps cultivate wisdom in the mind.)",
+      "sentence2": "Panya krea krou-soun del karp-karp tow-kan smia-gnyanh. (Wisdom is the light that leads to peace.)"
     },
     {
       "language": "Afrikaans",
-      "word": "vriendskap",
+      "word": "filosofie",
+      "meaning": "The study of the fundamental nature of knowledge, reality, and existence; philosophy.",
+      "type_in_language": "Selfstandige naamwoord",
       "type": "Noun",
-      "type_in_language": "selfstandige naamwoord",
-      "phonetic": "[ˈfrintskap]",
-      "meaning": "Friendship; a dedicated relationship of mutual trust and affection.",
-      "sentence1": "Hulle vriendskap het gegroei deur jare van wedersydse ondersteuning en vertroue. (Their friendship grew through years of mutual support and trust.)",
-      "sentence2": "'n Ware vriendskap is kosbaarder as enige aardse besitting. (A true friendship is more precious than any earthly possession.)"
+      "phonetic": "[fi.lo.zoˈfi]",
+      "sentence1": "Sy lewensfilosofie is om altyd positief te bly. (His philosophy of life is to always remain positive.)",
+      "sentence2": "Die universiteit bied 'n kursus in antieke filosofie aan. (The university offers a course in ancient philosophy.)"
     }
   ]
 }
