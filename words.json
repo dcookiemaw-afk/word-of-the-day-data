@@ -1,104 +1,94 @@
 {
   "words": [
     {
-      "language": "English",
-      "word": "reverie",
-      "meaning": "a state of being pleasantly lost in one's thoughts; a daydream",
+      "word": "cornucopia",
+      "meaning": "A symbol of plenty consisting of a horn overflowing with flowers, corn, and fruit; an abundant harvest yield",
       "type": "Noun",
       "type_in_language": "noun",
-      "phonetic": "[ˈrɛvəri]",
-      "sentence1": "She was lost in a sweet reverie while looking at the evening sky. (She was lost in a sweet reverie while looking at the evening sky.)",
-      "sentence2": "His gentle reverie was interrupted by the sudden ringing of the phone. (His gentle reverie was interrupted by the sudden ringing of the phone.)"
+      "phonetic": "[ˌkɔːr.njəˈkoʊ.pi.ə]",
+      "sentence1": "The autumn festival displayed a cornucopia of pumpkins, apples, and golden wheat. (The autumn festival displayed a cornucopia of pumpkins, apples, and golden wheat.)",
+      "sentence2": "After months of tending the orchard, the community revelled in a cornucopia of fresh produce. (After months of tending the orchard, the community revelled in a cornucopia of fresh produce.)"
     },
     {
-      "language": "Spanish",
-      "word": "ensueño",
-      "meaning": "a daydream, illusion, or vision of the imagination resembling a dream",
+      "word": "vendimia",
+      "meaning": "The grape harvest and vintage season, traditionally accompanied by joyous celebration and festivities",
       "type": "Noun",
       "type_in_language": "sustantivo",
-      "phonetic": "[enˈsweɲo]",
-      "sentence1": "El paisaje nocturno parecía un hermoso ensueño iluminado por las estrellas. (The nocturnal landscape looked like a beautiful daydream illuminated by the stars.)",
-      "sentence2": "Vivía en un constante ensueño de esperanzas y metas futuras. (He lived in a constant daydream of hopes and future goals.)"
+      "phonetic": "[benˈdi.mja]",
+      "sentence1": "El pueblo entero celebro con musica y danzas el inicio de la vendimia. (The entire village celebrated the start of the grape harvest with music and dances.)",
+      "sentence2": "Los campesinos recogieron racimos dorados durante una vendimia inolvidable. (The farmers gathered golden bunches during an unforgettable vintage.)"
     },
     {
-      "language": "French",
-      "word": "mirage",
-      "meaning": "an optical illusion or an unrealistic hope, dream, or vision",
+      "word": "moisson",
+      "meaning": "The harvesting of grain or crops; the season or yield of harvested produce",
       "type": "Noun",
       "type_in_language": "nom",
-      "phonetic": "[miʁaʒ]",
-      "sentence1": "Les étoiles scintillantes dansaient comme un mirage céleste. (The twinkling stars danced like a celestial mirage.)",
-      "sentence2": "Son ambition de toucher le ciel semblait un doux mirage. (His ambition to touch the sky seemed like a sweet mirage.)"
+      "phonetic": "[mwaˈsɔ̃]",
+      "sentence1": "Apres des mois de labeur, la moisson doree comblait de bonheur les cultivateurs. (After months of toil, the golden harvest filled the farmers with happiness.)",
+      "sentence2": "Le village organisa un grand banquet pour celebrer la fin de la moisson. (The village organized a great banquet to celebrate the end of the harvest.)"
     },
     {
-      "language": "German",
-      "word": "Sternbild",
-      "meaning": "a constellation of stars",
+      "word": "Erntedank",
+      "meaning": "Harvest thanksgiving; the festive occasion celebrating the gathering of crops with gratitude",
       "type": "Noun",
       "type_in_language": "Substantiv",
-      "phonetic": "[ˈʃtɛʁnˌbɪlt]",
-      "sentence1": "In der klaren Nacht konnte man jedes Sternbild am Himmel erkennen. (In the clear night one could recognize every constellation in the sky.)",
-      "sentence2": "Sie suchte nach ihrem Lieblingssternbild zwischen den funkelnden Lichtern. (She searched for her favorite constellation among the sparkling lights.)"
+      "phonetic": "[ˈɛʁntəˌdaŋk]",
+      "sentence1": "Die Dorfbewohner versammelten sich in froher Stimmung zum alljaehrlichen Erntedank. (The villagers gathered in a cheerful mood for the annual harvest thanksgiving.)",
+      "sentence2": "Beim festlichen Erntedank wurden die reichen Gaben der Felder dankbar geteilt. (At the festive harvest thanksgiving, the rich gifts of the fields were gratefully shared.)"
     },
     {
-      "language": "Japanese",
-      "word": "maboroshi",
-      "meaning": "a vision, illusion, phantom, or dreamlike thing that vanishes",
+      "word": "housaku",
+      "meaning": "A bumper crop or bountiful harvest that brings communal cheer and satisfaction",
       "type": "Noun",
       "type_in_language": "meishi",
-      "phonetic": "[maboɾoɕi]",
-      "sentence1": "Hoshizora no hikari wa yoru no maboroshi no yō datta. (The light of the starry sky was like a nocturnal illusion.)",
-      "sentence2": "Kirei na yume wa asa ni naru to maboroshi no yō ni kieta. (The beautiful dream vanished like a phantom when morning came.)"
+      "phonetic": "[hoːsakɯ]",
+      "sentence1": "Kotoshi wa housaku ni megumare, mura-juu ga yorokobi ni waki-tatta. (Blessed with a bountiful harvest this year, the entire village boiled over with joy.)",
+      "sentence2": "Nouka no hitobito wa housaku o iwatte utai odotta. (The farming folk sang and danced in celebration of the rich harvest.)"
     },
     {
-      "language": "Italian",
-      "word": "pulviscolo",
-      "meaning": "a fine dust or tiny particles floating in the air, often catching starlight",
+      "word": "mietitura",
+      "meaning": "The harvesting and reaping of grain crops, historically celebrated with song and feasting",
       "type": "Noun",
       "type_in_language": "sostantivo",
-      "phonetic": "[pulˈviskolo]",
-      "sentence1": "Il pulviscolo brillava illuminato dai raggi della luna. (The fine dust sparkled illuminated by the moonbeams.)",
-      "sentence2": "Osservava il pulviscolo danzare nella luce soffusa della notte. (He watched the dust motes dance in the soft light of the night.)"
+      "phonetic": "[mjetiˈtuːra]",
+      "sentence1": "Il canto armonioso dei contadini accompagnava la mietitura sotto il sole estivo. (The harmonious singing of the farmers accompanied the reaping under the summer sun.)",
+      "sentence2": "La fine della mietitura fu celebrata con un grande banchetto conviviale in piazza. (The end of the reaping was celebrated with a great convivial banquet in the town square.)"
     },
     {
-      "language": "Chinese",
-      "word": "huànxiǎng",
-      "meaning": "fantasy, illusion, daydream, or vision",
+      "word": "qiushou",
+      "meaning": "The autumn harvest season, characterized by gathering ripe crops and agrarian merriment",
       "type": "Noun",
-      "type_in_language": "míngcí",
-      "phonetic": "[xwân.ɕjàŋ]",
-      "sentence1": "Wǎnshàng de xīnggōng shì yīgè měilì de huànxiǎng. (The starry night sky is a beautiful fantasy.)",
-      "sentence2": "Tā zài mènghuàn zhōng zhuīzhú zìjǐ de mèngxiǎng. (She chases her dreams within her sweet illusions.)"
+      "type_in_language": "mingci",
+      "phonetic": "[tɕʰjoʊ̯˥ ʂoʊ̯˥]",
+      "sentence1": "Qiushou shijie, nongmin men kanzhe manchang de daogu lou chu le canlan de xiao rong. (During the autumn harvest season, the farmers broke into bright smiles seeing the threshing floor full of rice grains.)",
+      "sentence2": "Cunli de renmen zai qiushou zhi hou re-nao de juban le qingdian. (The villagers held a lively celebration after the autumn harvest.)"
     },
     {
-      "language": "Korean",
-      "word": "mongsang",
-      "meaning": "daydreaming, fantasy, or reverie",
+      "word": "pungnyeon",
+      "meaning": "A year of bountiful harvest or bumper yield, celebrated with seasonal joy",
       "type": "Noun",
       "type_in_language": "myeongsa",
-      "phonetic": "[moŋ.saŋ]",
-      "sentence1": "Bamhaneurui byeoldeureul bomyeo geunyeoneun mongsange jeojeotda. (Looking at the stars in the night sky, she sank into a reverie.)",
-      "sentence2": "Gwuui mongsangeun nunbusin bicheuro gadeukhaetda. (His daydream was filled with dazzling light.)"
+      "phonetic": "[pʰuŋnjʌn]",
+      "sentence1": "Maeul saramdeul-eun deulpan gadeukhan pungnyeon-eul maja pungmulnori-reul sijakhaetda. (Welcoming a bountiful harvest across the fields, the villagers began playing celebratory folk music.)",
+      "sentence2": "Gaeul baram sogeseo pungnyeon-ui gippeum-eul nanuneun meotjin janchi-ga yeollyeotda. (In the autumn breeze, a wonderful feast opened to share the joy of a bumper crop.)"
     },
     {
-      "language": "Khmer",
-      "word": "ak-ka-veary",
-      "meaning": "the sky, firmament, or upper atmosphere where stars shine",
+      "word": "chrot-kat",
+      "meaning": "The reaping and harvesting of crops, accompanied by traditional folk singing and communal rejoicing",
       "type": "Noun",
-      "type_in_language": "noun",
-      "phonetic": "[aʔkaʋaːri]",
-      "sentence1": "Ak-ka-veary ban phlaenos phngeur phnganh tov doy tarachanh. (The sky was illuminated brightly by the stars.)",
-      "sentence2": "Ke ban merh tov ak-ka-veary pel yup merl teanh pheap sa-at. (He looked up at the night sky and admired its beauty.)"
+      "type_in_language": "neam",
+      "phonetic": "[croːt.kat]",
+      "sentence1": "Nov pel chrot-kat, neak-sre teang-os khom-prang daoy smaradey rik-reay. (During harvest time, all the farmers worked diligently with joyful spirits.)",
+      "sentence2": "Pithi ban-chob chrot-kat ban tveu aoy phum teang-moul man tae sne-nhom. (The ceremony concluding the harvest made the entire village filled with smiles.)"
     },
     {
-      "language": "Afrikaans",
-      "word": "droom",
-      "meaning": "a dream, vision, or reverie",
+      "word": "oes",
+      "meaning": "The harvest or gathered crop yield, bringing relief, joy, and sustenance to the farming community",
       "type": "Noun",
       "type_in_language": "selfstandige naamwoord",
-      "phonetic": "[drʊəm]",
-      "sentence1": "Sy het na die sterre gekyk en aan 'n stil droom gedink. (She looked at the stars and thought of a quiet dream.)",
-      "sentence2": "Elke nag bring 'n nuwe droom onder die helder hemelruim. (Every night brings a new dream under the bright firmament.)"
+      "phonetic": "[us]",
+      "sentence1": "Die hele gemeenskap het vrolik bymekaargekom om die goue oes in te samel. (The entire community gathered cheerfully to collect the golden harvest.)",
+      "sentence2": "Na maande se harde werk het die gesonde oes groot dankbaarheid en feesvreugde gebring. (After months of hard work, the healthy harvest brought great gratitude and festive joy.)"
     }
   ]
 }
