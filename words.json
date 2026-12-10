@@ -1,94 +1,104 @@
 {
   "words": [
     {
-      "word": "cornucopia",
-      "meaning": "A symbol of plenty consisting of a horn overflowing with flowers, corn, and fruit; an abundant harvest yield",
+      "language": "English",
+      "word": "serenity",
+      "meaning": "The state of being calm, peaceful, and untroubled.",
       "type": "Noun",
-      "type_in_language": "noun",
-      "phonetic": "[ˌkɔːr.njəˈkoʊ.pi.ə]",
-      "sentence1": "The autumn festival displayed a cornucopia of pumpkins, apples, and golden wheat. (The autumn festival displayed a cornucopia of pumpkins, apples, and golden wheat.)",
-      "sentence2": "After months of tending the orchard, the community revelled in a cornucopia of fresh produce. (After months of tending the orchard, the community revelled in a cornucopia of fresh produce.)"
+      "type_in_language": "Noun",
+      "phonetic": "[səˈrɛnɪti]",
+      "sentence1": "She found deep serenity while walking alone through the quiet morning forest. (She found deep serenity while walking alone through the quiet morning forest.)",
+      "sentence2": "Meditation brings a sense of serenity to his otherwise hectic daily routine. (Meditation brings a sense of serenity to his otherwise hectic daily routine.)"
     },
     {
-      "word": "vendimia",
-      "meaning": "The grape harvest and vintage season, traditionally accompanied by joyous celebration and festivities",
+      "language": "Spanish",
+      "word": "sosiego",
+      "meaning": "Calmness, tranquility, or quietness of mind.",
       "type": "Noun",
       "type_in_language": "sustantivo",
-      "phonetic": "[benˈdi.mja]",
-      "sentence1": "El pueblo entero celebro con musica y danzas el inicio de la vendimia. (The entire village celebrated the start of the grape harvest with music and dances.)",
-      "sentence2": "Los campesinos recogieron racimos dorados durante una vendimia inolvidable. (The farmers gathered golden bunches during an unforgettable vintage.)"
+      "phonetic": "[soˈsjego]",
+      "sentence1": "El sonido de las olas le devolvio el sosiego despues de un dia dificil. (The sound of the waves restored his tranquility after a difficult day.)",
+      "sentence2": "Buscaba un momento de sosiego para poder leer su libro favorito en paz. (He was looking for a moment of quiet to be able to read his favorite book in peace.)"
     },
     {
-      "word": "moisson",
-      "meaning": "The harvesting of grain or crops; the season or yield of harvested produce",
+      "language": "French",
+      "word": "quiétude",
+      "meaning": "A state of calmness, peace, and freedom from anxiety.",
       "type": "Noun",
       "type_in_language": "nom",
-      "phonetic": "[mwaˈsɔ̃]",
-      "sentence1": "Apres des mois de labeur, la moisson doree comblait de bonheur les cultivateurs. (After months of toil, the golden harvest filled the farmers with happiness.)",
-      "sentence2": "Le village organisa un grand banquet pour celebrer la fin de la moisson. (The village organized a great banquet to celebrate the end of the harvest.)"
+      "phonetic": "[kjetyd]",
+      "sentence1": "La quietude du village de montagne aide les ecrivains a trouver l'inspiration. (The tranquility of the mountain village helps writers find inspiration.)",
+      "sentence2": "Il savourait la quietude de cette belle matinee d'automne. (He was enjoying the peace of this beautiful autumn morning.)"
     },
     {
-      "word": "Erntedank",
-      "meaning": "Harvest thanksgiving; the festive occasion celebrating the gathering of crops with gratitude",
+      "language": "German",
+      "word": "Gelassenheit",
+      "meaning": "Serenity, composure, or calmness of mind in stressful situations.",
       "type": "Noun",
-      "type_in_language": "Substantiv",
-      "phonetic": "[ˈɛʁntəˌdaŋk]",
-      "sentence1": "Die Dorfbewohner versammelten sich in froher Stimmung zum alljaehrlichen Erntedank. (The villagers gathered in a cheerful mood for the annual harvest thanksgiving.)",
-      "sentence2": "Beim festlichen Erntedank wurden die reichen Gaben der Felder dankbar geteilt. (At the festive harvest thanksgiving, the rich gifts of the fields were gratefully shared.)"
+      "type_in_language": "Nomen",
+      "phonetic": "[ɡəˈlasn̩haɪ̯t]",
+      "sentence1": "Mit grosser Gelassenheit meisterte sie die unerwartete Krise im Buro. (With great composure she mastered the unexpected crisis in the office.)",
+      "sentence2": "Yoga hilft ihm dabei, seine innerliche Gelassenheit im Alltag zu bewahren. (Yoga helps him to maintain his inner serenity in everyday life.)"
     },
     {
-      "word": "housaku",
-      "meaning": "A bumper crop or bountiful harvest that brings communal cheer and satisfaction",
+      "language": "Japanese",
+      "word": "iyashi",
+      "meaning": "Healing, soothing, or therapeutic comfort that brings emotional relief.",
       "type": "Noun",
       "type_in_language": "meishi",
-      "phonetic": "[hoːsakɯ]",
-      "sentence1": "Kotoshi wa housaku ni megumare, mura-juu ga yorokobi ni waki-tatta. (Blessed with a bountiful harvest this year, the entire village boiled over with joy.)",
-      "sentence2": "Nouka no hitobito wa housaku o iwatte utai odotta. (The farming folk sang and danced in celebration of the rich harvest.)"
+      "phonetic": "[ijaɕi]",
+      "sentence1": "Kare ni totte, petto to no jikan wa kokoro no iyashi desu. (For him, time with his pets is healing for the heart.)",
+      "sentence2": "Shizen no naka o aruku koto wa saikou no iyashi ni naru. (Walking in nature becomes the ultimate comfort and soothing experience.)"
     },
     {
-      "word": "mietitura",
-      "meaning": "The harvesting and reaping of grain crops, historically celebrated with song and feasting",
+      "language": "Italian",
+      "word": "tranquillita",
+      "meaning": "A state of peace, calm, and freedom from worry.",
       "type": "Noun",
       "type_in_language": "sostantivo",
-      "phonetic": "[mjetiˈtuːra]",
-      "sentence1": "Il canto armonioso dei contadini accompagnava la mietitura sotto il sole estivo. (The harmonious singing of the farmers accompanied the reaping under the summer sun.)",
-      "sentence2": "La fine della mietitura fu celebrata con un grande banchetto conviviale in piazza. (The end of the reaping was celebrated with a great convivial banquet in the town square.)"
+      "phonetic": "[traŋkwilliˈta]",
+      "sentence1": "Dopo tanti anni di stress, cercava solo un po' di tranquillita in campagna. (After so many years of stress, he was just looking for a bit of tranquility in the countryside.)",
+      "sentence2": "La tranquillita della notte favoriva la sua concentrazione nello studio. (The peace of the night favored his concentration while studying.)"
     },
     {
-      "word": "qiushou",
-      "meaning": "The autumn harvest season, characterized by gathering ripe crops and agrarian merriment",
-      "type": "Noun",
-      "type_in_language": "mingci",
-      "phonetic": "[tɕʰjoʊ̯˥ ʂoʊ̯˥]",
-      "sentence1": "Qiushou shijie, nongmin men kanzhe manchang de daogu lou chu le canlan de xiao rong. (During the autumn harvest season, the farmers broke into bright smiles seeing the threshing floor full of rice grains.)",
-      "sentence2": "Cunli de renmen zai qiushou zhi hou re-nao de juban le qingdian. (The villagers held a lively celebration after the autumn harvest.)"
+      "language": "Chinese",
+      "word": "anxin",
+      "meaning": "To feel at ease, relieved, or free from worry and anxiety.",
+      "type": "Adjective",
+      "type_in_language": "xingrongci",
+      "phonetic": "[an ɕin]",
+      "sentence1": "Ting dao hai zi ping an dao jia, ta cai zhen zheng de anxin le. (Hearing that the child arrived home safely, she finally felt truly at ease.)",
+      "sentence2": "Zhege yaoshi ni na zhe, women ye geng anxin. (Take this key, and we will also feel more at ease.)"
     },
     {
-      "word": "pungnyeon",
-      "meaning": "A year of bountiful harvest or bumper yield, celebrated with seasonal joy",
-      "type": "Noun",
-      "type_in_language": "myeongsa",
-      "phonetic": "[pʰuŋnjʌn]",
-      "sentence1": "Maeul saramdeul-eun deulpan gadeukhan pungnyeon-eul maja pungmulnori-reul sijakhaetda. (Welcoming a bountiful harvest across the fields, the villagers began playing celebratory folk music.)",
-      "sentence2": "Gaeul baram sogeseo pungnyeon-ui gippeum-eul nanuneun meotjin janchi-ga yeollyeotda. (In the autumn breeze, a wonderful feast opened to share the joy of a bumper crop.)"
+      "language": "Korean",
+      "word": "ma-eum-pyeon-an",
+      "meaning": "A feeling of peace of mind, comfort, and emotional ease.",
+      "type": "Adjective",
+      "type_in_language": "hyeongyongsa",
+      "phonetic": "[maum pʰjʌnan]",
+      "sentence1": "Chingura-wa iyagi-reul na-nu-myeon-seo ma-eum-i pyeon-an-hae-jyeot-da. (My mind became peaceful while chatting with my friend.)",
+      "sentence2": "I no-rae-reul deu-reu-myeon ma-eum-i pyeon-an-hae-ji-neun geot gat-da. (Listening to this song seems to make the heart feel at peace.)"
     },
     {
-      "word": "chrot-kat",
-      "meaning": "The reaping and harvesting of crops, accompanied by traditional folk singing and communal rejoicing",
-      "type": "Noun",
-      "type_in_language": "neam",
-      "phonetic": "[croːt.kat]",
-      "sentence1": "Nov pel chrot-kat, neak-sre teang-os khom-prang daoy smaradey rik-reay. (During harvest time, all the farmers worked diligently with joyful spirits.)",
-      "sentence2": "Pithi ban-chob chrot-kat ban tveu aoy phum teang-moul man tae sne-nhom. (The ceremony concluding the harvest made the entire village filled with smiles.)"
+      "language": "Khmer",
+      "word": "sug-sabay",
+      "meaning": "Happy, joyful, comfortable, and well-being in spirit.",
+      "type": "Adjective",
+      "type_in_language": "kuna neam",
+      "phonetic": "[suk sabaːj]",
+      "sentence1": "Knhom trov-kar pel-vele sug-sabay nov knong chet chnerh pi karngan. (I need a comfortable time of happiness in my heart far away from work.)",
+      "sentence2": "Krom-kruosa rous-nov anak mean pheap sug-sabay sam-rab tngai nis. (The family lives with a feeling of happiness and well-being for this day.)"
     },
     {
-      "word": "oes",
-      "meaning": "The harvest or gathered crop yield, bringing relief, joy, and sustenance to the farming community",
+      "language": "Afrikaans",
+      "word": "gemoedsrus",
+      "meaning": "Peace of mind, tranquility, and emotional calm.",
       "type": "Noun",
       "type_in_language": "selfstandige naamwoord",
-      "phonetic": "[us]",
-      "sentence1": "Die hele gemeenskap het vrolik bymekaargekom om die goue oes in te samel. (The entire community gathered cheerfully to collect the golden harvest.)",
-      "sentence2": "Na maande se harde werk het die gesonde oes groot dankbaarheid en feesvreugde gebring. (After months of hard work, the healthy harvest brought great gratitude and festive joy.)"
+      "phonetic": "[χəˈmutsrøs]",
+      "sentence1": "Om sy huis te versekering gee hom groot gemoedsrus vir die toekoms. (Insuring his house gives him great peace of mind for the future.)",
+      "sentence2": "Sy het uiteindelik gemoedsrus gekry nadat die probleem opgelos is. (She finally found peace of mind after the problem was resolved.)"
     }
   ]
 }
