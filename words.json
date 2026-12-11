@@ -1,104 +1,94 @@
 {
   "words": [
     {
-      "language": "English",
-      "word": "serenity",
-      "meaning": "The state of being calm, peaceful, and untroubled.",
+      "word": "Sapience",
+      "meaning": "Deep wisdom, discernment, and elevated philosophical judgment.",
       "type": "Noun",
       "type_in_language": "Noun",
-      "phonetic": "[səˈrɛnɪti]",
-      "sentence1": "She found deep serenity while walking alone through the quiet morning forest. (She found deep serenity while walking alone through the quiet morning forest.)",
-      "sentence2": "Meditation brings a sense of serenity to his otherwise hectic daily routine. (Meditation brings a sense of serenity to his otherwise hectic daily routine.)"
+      "phonetic": "[ˈseɪpiəns]",
+      "sentence1": "The ancient text was revered for the enduring sapience embedded within its verses. (The ancient text was revered for the enduring wisdom embedded within its verses.)",
+      "sentence2": "Years of solitude and meditation granted the scholar a rare sapience. (Years of solitude and meditation granted the scholar a rare, profound wisdom.)"
     },
     {
-      "language": "Spanish",
-      "word": "sosiego",
-      "meaning": "Calmness, tranquility, or quietness of mind.",
+      "word": "Sensatez",
+      "meaning": "Sound judgment, practical wisdom, and sobriety of mind in thought and conduct.",
       "type": "Noun",
-      "type_in_language": "sustantivo",
-      "phonetic": "[soˈsjego]",
-      "sentence1": "El sonido de las olas le devolvio el sosiego despues de un dia dificil. (The sound of the waves restored his tranquility after a difficult day.)",
-      "sentence2": "Buscaba un momento de sosiego para poder leer su libro favorito en paz. (He was looking for a moment of quiet to be able to read his favorite book in peace.)"
+      "type_in_language": "Sustantivo",
+      "phonetic": "[sensaˈteθ]",
+      "sentence1": "El maestro respondio a las disputas con admirable sensatez. (The master responded to the disputes with admirable wisdom.)",
+      "sentence2": "La busqueda filosofica exige tanto curiosidad como sensatez. (The philosophical quest demands both curiosity and sound judgment.)"
     },
     {
-      "language": "French",
-      "word": "quiétude",
-      "meaning": "A state of calmness, peace, and freedom from anxiety.",
+      "word": "Lucidite",
+      "meaning": "Intellectual clarity, philosophical discernment, and the capacity to perceive fundamental reality clearly.",
       "type": "Noun",
-      "type_in_language": "nom",
-      "phonetic": "[kjetyd]",
-      "sentence1": "La quietude du village de montagne aide les ecrivains a trouver l'inspiration. (The tranquility of the mountain village helps writers find inspiration.)",
-      "sentence2": "Il savourait la quietude de cette belle matinee d'automne. (He was enjoying the peace of this beautiful autumn morning.)"
+      "type_in_language": "Nom feminin",
+      "phonetic": "[ly.si.di.te]",
+      "sentence1": "Sa lucidite philosophique lui permettait de surmonter les illusions du monde. (His philosophical clarity allowed him to overcome the illusions of the world.)",
+      "sentence2": "Face a la complexite de l'existence, elle fit preuve d'une remarquable lucidite. (Faced with the complexity of existence, she demonstrated remarkable discernment.)"
     },
     {
-      "language": "German",
-      "word": "Gelassenheit",
-      "meaning": "Serenity, composure, or calmness of mind in stressful situations.",
+      "word": "Erkenntnis",
+      "meaning": "The philosophical attainment of knowledge, deep insight, and epistemological realization.",
       "type": "Noun",
-      "type_in_language": "Nomen",
-      "phonetic": "[ɡəˈlasn̩haɪ̯t]",
-      "sentence1": "Mit grosser Gelassenheit meisterte sie die unerwartete Krise im Buro. (With great composure she mastered the unexpected crisis in the office.)",
-      "sentence2": "Yoga hilft ihm dabei, seine innerliche Gelassenheit im Alltag zu bewahren. (Yoga helps him to maintain his inner serenity in everyday life.)"
+      "type_in_language": "Substantiv",
+      "phonetic": "[ɛɐ̯ˈkɛntnɪs]",
+      "sentence1": "Das Streben nach reiner Erkenntnis bildete den Kern seines Lebenswerks. (The pursuit of pure knowledge formed the core of his life's work.)",
+      "sentence2": "Aus philosophischer Reflexion entspringt oft eine neue Erkenntnis uber das Sein. (From philosophical reflection often springs a new insight into existence.)"
     },
     {
-      "language": "Japanese",
-      "word": "iyashi",
-      "meaning": "Healing, soothing, or therapeutic comfort that brings emotional relief.",
+      "word": "Satori",
+      "meaning": "Deep insight, intuitive awakening, and realization of philosophical truth in Zen traditions.",
       "type": "Noun",
-      "type_in_language": "meishi",
-      "phonetic": "[ijaɕi]",
-      "sentence1": "Kare ni totte, petto to no jikan wa kokoro no iyashi desu. (For him, time with his pets is healing for the heart.)",
-      "sentence2": "Shizen no naka o aruku koto wa saikou no iyashi ni naru. (Walking in nature becomes the ultimate comfort and soothing experience.)"
+      "type_in_language": "Meishi",
+      "phonetic": "[sa.to.ɾi]",
+      "sentence1": "Nagai meikou no hate ni, kare wa tsui ni satori o hiraita. (At the end of long contemplation, he finally attained enlightenment.)",
+      "sentence2": "Satori wa kotoba o koeta shinri no rikai de aru. (Enlightenment is the understanding of truth beyond words.)"
     },
     {
-      "language": "Italian",
-      "word": "tranquillita",
-      "meaning": "A state of peace, calm, and freedom from worry.",
+      "word": "Lungimiranza",
+      "meaning": "Far-sighted wisdom, philosophical foresight, and the ability to perceive long-term consequences.",
       "type": "Noun",
-      "type_in_language": "sostantivo",
-      "phonetic": "[traŋkwilliˈta]",
-      "sentence1": "Dopo tanti anni di stress, cercava solo un po' di tranquillita in campagna. (After so many years of stress, he was just looking for a bit of tranquility in the countryside.)",
-      "sentence2": "La tranquillita della notte favoriva la sua concentrazione nello studio. (The peace of the night favored his concentration while studying.)"
+      "type_in_language": "Sostantivo",
+      "phonetic": "[lundʒimiˈrantsa]",
+      "sentence1": "La sua lungimiranza gli consenti di prevedere le correnti del pensiero moderno. (His far-sighted wisdom allowed him to anticipate the currents of modern thought.)",
+      "sentence2": "I grandi pensatori sono ricordati per la loro straordinaria lungimiranza. (Great thinkers are remembered for their extraordinary foresight.)"
     },
     {
-      "language": "Chinese",
-      "word": "anxin",
-      "meaning": "To feel at ease, relieved, or free from worry and anxiety.",
-      "type": "Adjective",
-      "type_in_language": "xingrongci",
-      "phonetic": "[an ɕin]",
-      "sentence1": "Ting dao hai zi ping an dao jia, ta cai zhen zheng de anxin le. (Hearing that the child arrived home safely, she finally felt truly at ease.)",
-      "sentence2": "Zhege yaoshi ni na zhe, women ye geng anxin. (Take this key, and we will also feel more at ease.)"
-    },
-    {
-      "language": "Korean",
-      "word": "ma-eum-pyeon-an",
-      "meaning": "A feeling of peace of mind, comfort, and emotional ease.",
-      "type": "Adjective",
-      "type_in_language": "hyeongyongsa",
-      "phonetic": "[maum pʰjʌnan]",
-      "sentence1": "Chingura-wa iyagi-reul na-nu-myeon-seo ma-eum-i pyeon-an-hae-jyeot-da. (My mind became peaceful while chatting with my friend.)",
-      "sentence2": "I no-rae-reul deu-reu-myeon ma-eum-i pyeon-an-hae-ji-neun geot gat-da. (Listening to this song seems to make the heart feel at peace.)"
-    },
-    {
-      "language": "Khmer",
-      "word": "sug-sabay",
-      "meaning": "Happy, joyful, comfortable, and well-being in spirit.",
-      "type": "Adjective",
-      "type_in_language": "kuna neam",
-      "phonetic": "[suk sabaːj]",
-      "sentence1": "Knhom trov-kar pel-vele sug-sabay nov knong chet chnerh pi karngan. (I need a comfortable time of happiness in my heart far away from work.)",
-      "sentence2": "Krom-kruosa rous-nov anak mean pheap sug-sabay sam-rab tngai nis. (The family lives with a feeling of happiness and well-being for this day.)"
-    },
-    {
-      "language": "Afrikaans",
-      "word": "gemoedsrus",
-      "meaning": "Peace of mind, tranquility, and emotional calm.",
+      "word": "Zhihui",
+      "meaning": "Wisdom; the highest capacity of discernment, insight, and philosophical comprehension.",
       "type": "Noun",
-      "type_in_language": "selfstandige naamwoord",
-      "phonetic": "[χəˈmutsrøs]",
-      "sentence1": "Om sy huis te versekering gee hom groot gemoedsrus vir die toekoms. (Insuring his house gives him great peace of mind for the future.)",
-      "sentence2": "Sy het uiteindelik gemoedsrus gekry nadat die probleem opgelos is. (She finally found peace of mind after the problem was resolved.)"
+      "type_in_language": "Mingci",
+      "phonetic": "[ʈʂʐ̩˥˩ xweɪ̯˥˩]",
+      "sentence1": "Gudai zhexuejia tongguo mingxiang huodele shenke de zhihui. (Ancient philosophers gained profound wisdom through contemplation.)",
+      "sentence2": "Zhenzheng de zhihui bunan zaiyu zhishi de duogua, eryu dui shengming de dongcha. (True wisdom lies not in the abundance of knowledge, but in insight into life.)"
+    },
+    {
+      "word": "Seongchal",
+      "meaning": "Philosophical introspection, self-examination, and deep contemplation of existence and ethics.",
+      "type": "Noun",
+      "type_in_language": "Myeongsa",
+      "phonetic": "[sʰʌŋtɕʰaɭ]",
+      "sentence1": "Gipeun seongchal-eul tonghae insaeng-ui bonjil-eul kkaedadge doenda. (Through deep self-reflection, one comes to realize the essence of life.)",
+      "sentence2": "Cheolhakjeok seongchal-eun jinsilhan saleul salgi wihan pilsujeok gwajeong-ida. (Philosophical introspection is an essential process for living an authentic life.)"
+    },
+    {
+      "word": "Vicharana",
+      "meaning": "Analytical contemplation, thoughtful inquiry, and philosophical discernment.",
+      "type": "Noun",
+      "type_in_language": "Neam",
+      "phonetic": "[ʋiː.caː.rɔː.naː]",
+      "sentence1": "Vicharana l'or chuoy aoy manuh yol-doeng ampi sachak-thoam nei chivit. (Good philosophical reflection helps people understand the truth of life.)",
+      "sentence2": "Neak-prak chong banghan tha kar tveu vicharana nung noam mok nov pheap-chhbuh. (The sage wished to show that practicing contemplation brings about clarity.)"
+    },
+    {
+      "word": "Besinning",
+      "meaning": "Profound contemplation, philosophical reflection, and deliberate mindfulness.",
+      "type": "Noun",
+      "type_in_language": "Selfstandige naamwoord",
+      "phonetic": "[bəˈsənɪŋ]",
+      "sentence1": "Stil besinning stel die denker in staat om die lewe te begryp. (Quiet contemplation enables the thinker to comprehend life.)",
+      "sentence2": "Na maande van diep besinning het hy 'n nuwe lewensbeskouing gevind. (After months of deep reflection, he found a new outlook on life.)"
     }
   ]
 }

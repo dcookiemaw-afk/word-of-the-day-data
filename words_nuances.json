@@ -2,11 +2,11 @@
   "nuances": [
     {
       "language": "English",
-      "title": "Turn a Blind Eye",
-      "type": "Idiom & Origin",
-      "meaning": "To deliberately ignore or pretend not to notice something wrong or unpleasant happening.",
-      "nuance_explanation": "Originating from British naval lore, the phrase is famously attributed to Admiral Horatio Nelson, who lifted his telescope to his blind eye to intentionally ignore a signal to retreat during the Battle of Copenhagen. Today, it specifically implies willful ignorance or complicity by someone in a position of authority.",
-      "example_usage": "The manager chose to turn a blind eye to the minor rule infractions rather than create unnecessary conflict among the team."
+      "title": "Free Rein vs Free Reign",
+      "type": "Common Misconception",
+      "meaning": "Having unrestricted liberty or complete freedom of action to make decisions without oversight.",
+      "nuance_explanation": "Derived from equestrianism, where loosening the leather reins gives a horse total directional freedom, this phrase is frequently miswritten as 'free reign' due to the intuitive association with monarchical authority. While 'reign' evokes ruling unchecked, the authentic historical expression always refers to the rider's reins.",
+      "example_usage": "Once the board approved the budget, they gave the creative director free rein to produce the entire advertising campaign."
     }
   ]
 }
