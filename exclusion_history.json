@@ -11,7 +11,8 @@
     "sagacity",
     "fortitude",
     "reverie",
-    "serenity"
+    "serenity",
+    "cordiality"
   ],
   "Spanish": [
     "camaraderia",
@@ -25,7 +26,8 @@
     "prudencia",
     "aliento",
     "ensueño",
-    "sosiego"
+    "sosiego",
+    "fraternidad"
   ],
   "French": [
     "camaraderie",
@@ -39,7 +41,8 @@
     "sagesse",
     "audace",
     "mirage",
-    "quiétude"
+    "quiétude",
+    "fraternite"
   ],
   "German": [
     "verbundenheit",
@@ -53,7 +56,8 @@
     "Weisheit",
     "Zuversicht",
     "Sternbild",
-    "Gelassenheit"
+    "Gelassenheit",
+    "Zusammenhalt"
   ],
   "Japanese": [
     "kizuna",
@@ -67,7 +71,8 @@
     "tetsugaku",
     "yuuki",
     "maboroshi",
-    "iyashi"
+    "iyashi",
+    "tsunagari"
   ],
   "Italian": [
     "affinita",
@@ -81,7 +86,8 @@
     "sapienza",
     "ardimento",
     "pulviscolo",
-    "tranquillita"
+    "tranquillita",
+    "fratellanza"
   ],
   "Chinese": [
     "ganqing",
@@ -95,7 +101,8 @@
     "zhexue",
     "yongqi",
     "huànxiǎng",
-    "anxin"
+    "anxin",
+    "qingyi"
   ],
   "Korean": [
     "jeong",
@@ -109,7 +116,8 @@
     "jihye",
     "yonggi",
     "mongsang",
-    "ma-eum-pyeon-an"
+    "ma-eum-pyeon-an",
+    "yudae"
   ],
   "Khmer": [
     "santifap",
@@ -123,7 +131,8 @@
     "panya",
     "klahan",
     "ak-ka-veary",
-    "sug-sabay"
+    "sug-sabay",
+    "chamnong"
   ],
   "Afrikaans": [
     "saamhorigheid",
@@ -137,6 +146,7 @@
     "filosofie",
     "moed",
     "droom",
-    "gemoedsrus"
+    "gemoedsrus",
+    "kameraadskap"
   ]
 }

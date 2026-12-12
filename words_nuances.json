@@ -2,11 +2,11 @@
   "nuances": [
     {
       "language": "English",
-      "title": "Free Rein vs Free Reign",
+      "title": "Bated Breath vs Baited Breath",
       "type": "Common Misconception",
-      "meaning": "Having unrestricted liberty or complete freedom of action to make decisions without oversight.",
-      "nuance_explanation": "Derived from equestrianism, where loosening the leather reins gives a horse total directional freedom, this phrase is frequently miswritten as 'free reign' due to the intuitive association with monarchical authority. While 'reign' evokes ruling unchecked, the authentic historical expression always refers to the rider's reins.",
-      "example_usage": "Once the board approved the budget, they gave the creative director free rein to produce the entire advertising campaign."
+      "meaning": "Waiting in eager, anxious suspense to the point of holding one's breath.",
+      "nuance_explanation": "\"Bated\" is a historical shortening of \"abated\" (diminished or curtailed), meaning one's respiration is literally lessened due to suspense. Writing \"baited\" is an eggcorn that mistakenly confuses the concept of restrained breathing with the imagery of lures or traps.",
+      "example_usage": "The entire room waited with bated breath as the technician entered the final decryption key."
     }
   ]
 }

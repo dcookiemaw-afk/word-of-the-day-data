@@ -1,94 +1,104 @@
 {
   "words": [
     {
-      "word": "Sapience",
-      "meaning": "Deep wisdom, discernment, and elevated philosophical judgment.",
+      "language": "English",
+      "word": "cordiality",
+      "phonetic": "[ˌkɔːrdiˈæləti]",
       "type": "Noun",
-      "type_in_language": "Noun",
-      "phonetic": "[ˈseɪpiəns]",
-      "sentence1": "The ancient text was revered for the enduring sapience embedded within its verses. (The ancient text was revered for the enduring wisdom embedded within its verses.)",
-      "sentence2": "Years of solitude and meditation granted the scholar a rare sapience. (Years of solitude and meditation granted the scholar a rare, profound wisdom.)"
+      "type_in_language": "noun",
+      "meaning": "Sincere warmth, friendliness, and genuine affection in social relationships.",
+      "sentence1": "Their long conversation was marked by deep cordiality and mutual respect. (Their long conversation was marked by deep cordiality and mutual respect.)",
+      "sentence2": "The cordiality between the two neighbors grew stronger with each passing year. (The cordiality between the two neighbors grew stronger with each passing year.)"
     },
     {
-      "word": "Sensatez",
-      "meaning": "Sound judgment, practical wisdom, and sobriety of mind in thought and conduct.",
+      "language": "Spanish",
+      "word": "fraternidad",
+      "phonetic": "[fɾateɾniˈðað]",
       "type": "Noun",
-      "type_in_language": "Sustantivo",
-      "phonetic": "[sensaˈteθ]",
-      "sentence1": "El maestro respondio a las disputas con admirable sensatez. (The master responded to the disputes with admirable wisdom.)",
-      "sentence2": "La busqueda filosofica exige tanto curiosidad como sensatez. (The philosophical quest demands both curiosity and sound judgment.)"
+      "type_in_language": "sustantivo",
+      "meaning": "Brotherhood, deep mutual affection, and companionable unity between individuals.",
+      "sentence1": "Ellos compartieron un lazo de fraternidad que duro toda la vida. (They shared a bond of fraternity that lasted a lifetime.)",
+      "sentence2": "El club promovio un ambiente de fraternidad y comprension mutua. (The club promoted an atmosphere of brotherhood and mutual understanding.)"
     },
     {
-      "word": "Lucidite",
-      "meaning": "Intellectual clarity, philosophical discernment, and the capacity to perceive fundamental reality clearly.",
+      "language": "French",
+      "word": "fraternite",
+      "phonetic": "[fʁatɛʁniˈte]",
       "type": "Noun",
-      "type_in_language": "Nom feminin",
-      "phonetic": "[ly.si.di.te]",
-      "sentence1": "Sa lucidite philosophique lui permettait de surmonter les illusions du monde. (His philosophical clarity allowed him to overcome the illusions of the world.)",
-      "sentence2": "Face a la complexite de l'existence, elle fit preuve d'une remarquable lucidite. (Faced with the complexity of existence, she demonstrated remarkable discernment.)"
+      "type_in_language": "nom feminin",
+      "meaning": "Fraternity, fellowship, and warm brotherly affection uniting people.",
+      "sentence1": "Leur fraternite leur a permis de surmonter ensemble les epreuves. (Their fraternity allowed them to overcome hardships together.)",
+      "sentence2": "Il existe une veritable fraternite entre ces vieux compagnons de route. (A true fraternity exists between these old traveling companions.)"
     },
     {
-      "word": "Erkenntnis",
-      "meaning": "The philosophical attainment of knowledge, deep insight, and epistemological realization.",
+      "language": "German",
+      "word": "Zusammenhalt",
+      "phonetic": "[tsuˈzamənˌhalt]",
       "type": "Noun",
       "type_in_language": "Substantiv",
-      "phonetic": "[ɛɐ̯ˈkɛntnɪs]",
-      "sentence1": "Das Streben nach reiner Erkenntnis bildete den Kern seines Lebenswerks. (The pursuit of pure knowledge formed the core of his life's work.)",
-      "sentence2": "Aus philosophischer Reflexion entspringt oft eine neue Erkenntnis uber das Sein. (From philosophical reflection often springs a new insight into existence.)"
+      "meaning": "Cohesion, solidarity, and the supportive bond that ties friends and groups closely together.",
+      "sentence1": "Der Zusammenhalt unter den Freunden half ihnen durch schwere Zeiten. (The cohesion among the friends helped them through difficult times.)",
+      "sentence2": "In diesem Team spuert man einen starken Zusammenhalt und Vertrauen. (In this team, one feels a strong solidarity and trust.)"
     },
     {
-      "word": "Satori",
-      "meaning": "Deep insight, intuitive awakening, and realization of philosophical truth in Zen traditions.",
+      "language": "Japanese",
+      "word": "tsunagari",
+      "phonetic": "[tsɯnaɡaɾi]",
       "type": "Noun",
-      "type_in_language": "Meishi",
-      "phonetic": "[sa.to.ɾi]",
-      "sentence1": "Nagai meikou no hate ni, kare wa tsui ni satori o hiraita. (At the end of long contemplation, he finally attained enlightenment.)",
-      "sentence2": "Satori wa kotoba o koeta shinri no rikai de aru. (Enlightenment is the understanding of truth beyond words.)"
+      "type_in_language": "meishi",
+      "meaning": "A human bond, emotional connection, or close interpersonal tie.",
+      "sentence1": "Hito to hito to no kokoro no tsunagari ga nani yori mo taisetsu desu. (The emotional connection between people is more important than anything else.)",
+      "sentence2": "Furui tomodachi to no atatakai tsunagari o kanjita. (I felt a warm connection with my old friend.)"
     },
     {
-      "word": "Lungimiranza",
-      "meaning": "Far-sighted wisdom, philosophical foresight, and the ability to perceive long-term consequences.",
+      "language": "Italian",
+      "word": "fratellanza",
+      "phonetic": "[fratelˈlantsa]",
       "type": "Noun",
-      "type_in_language": "Sostantivo",
-      "phonetic": "[lundʒimiˈrantsa]",
-      "sentence1": "La sua lungimiranza gli consenti di prevedere le correnti del pensiero moderno. (His far-sighted wisdom allowed him to anticipate the currents of modern thought.)",
-      "sentence2": "I grandi pensatori sono ricordati per la loro straordinaria lungimiranza. (Great thinkers are remembered for their extraordinary foresight.)"
+      "type_in_language": "sostantivo femminile",
+      "meaning": "Brotherhood, companionship, and a heartfelt sense of connection and fellowship.",
+      "sentence1": "Tra di loro nacque una profonda fratellanza che il tempo non pote scalfire. (Between them arose a deep brotherhood that time could not diminish.)",
+      "sentence2": "La musica ha creato un senso di fratellanza e gioia condivisa tra tutti. (The music created a sense of brotherhood and shared joy among everyone.)"
     },
     {
-      "word": "Zhihui",
-      "meaning": "Wisdom; the highest capacity of discernment, insight, and philosophical comprehension.",
+      "language": "Chinese",
+      "word": "qingyi",
+      "phonetic": "[tɕʰiŋ˧˥ i˥˩]",
       "type": "Noun",
-      "type_in_language": "Mingci",
-      "phonetic": "[ʈʂʐ̩˥˩ xweɪ̯˥˩]",
-      "sentence1": "Gudai zhexuejia tongguo mingxiang huodele shenke de zhihui. (Ancient philosophers gained profound wisdom through contemplation.)",
-      "sentence2": "Zhenzheng de zhihui bunan zaiyu zhishi de duogua, eryu dui shengming de dongcha. (True wisdom lies not in the abundance of knowledge, but in insight into life.)"
+      "type_in_language": "mingci",
+      "meaning": "Affectionate feelings, sincere fellowship, and deep-seated friendship.",
+      "sentence1": "Tamen duonian lai de shenhou qingyi congwei gaibian. (Their profound friendship over the years has never changed.)",
+      "sentence2": "Zhe fen zhencheng de qingyi wenruan le wo de xinling. (This sincere friendship warmed my soul.)"
     },
     {
-      "word": "Seongchal",
-      "meaning": "Philosophical introspection, self-examination, and deep contemplation of existence and ethics.",
+      "language": "Korean",
+      "word": "yudae",
+      "phonetic": "[jude̞]",
       "type": "Noun",
-      "type_in_language": "Myeongsa",
-      "phonetic": "[sʰʌŋtɕʰaɭ]",
-      "sentence1": "Gipeun seongchal-eul tonghae insaeng-ui bonjil-eul kkaedadge doenda. (Through deep self-reflection, one comes to realize the essence of life.)",
-      "sentence2": "Cheolhakjeok seongchal-eun jinsilhan saleul salgi wihan pilsujeok gwajeong-ida. (Philosophical introspection is an essential process for living an authentic life.)"
+      "type_in_language": "myeongsa",
+      "meaning": "A bond, tie, or relational connection fostering mutual intimacy and solidarity.",
+      "sentence1": "Du saram-eun orae-doen daehwa-reul tonghae gipeun yudae-reul hyeongseonghaetda. (The two people formed a deep bond through a long conversation.)",
+      "sentence2": "I mo-im-eun chingu-deul sai-ui kkeunkkeukhan yudae-reul boyeojunda. (This gathering shows the tight-knit bond between friends.)"
     },
     {
-      "word": "Vicharana",
-      "meaning": "Analytical contemplation, thoughtful inquiry, and philosophical discernment.",
+      "language": "Khmer",
+      "word": "chamnong",
+      "phonetic": "[cɑm.nɑːŋ]",
       "type": "Noun",
-      "type_in_language": "Neam",
-      "phonetic": "[ʋiː.caː.rɔː.naː]",
-      "sentence1": "Vicharana l'or chuoy aoy manuh yol-doeng ampi sachak-thoam nei chivit. (Good philosophical reflection helps people understand the truth of life.)",
-      "sentence2": "Neak-prak chong banghan tha kar tveu vicharana nung noam mok nov pheap-chhbuh. (The sage wished to show that practicing contemplation brings about clarity.)"
+      "type_in_language": "neam",
+      "meaning": "A tie, binding connection, or affectionate attachment joining individuals together.",
+      "sentence1": "Puk-keh mean chamnong sneh-ha ning ka-roab-an yang chroav-chrov. (They have a bond of affection and deep mutual esteem.)",
+      "sentence2": "Chamnong chet thveu oy puk-keh neu chitt knea rohot. (The bond of heart keeps them close to each other always.)"
     },
     {
-      "word": "Besinning",
-      "meaning": "Profound contemplation, philosophical reflection, and deliberate mindfulness.",
+      "language": "Afrikaans",
+      "word": "kameraadskap",
+      "phonetic": "[kaməˈrɑːtskap]",
       "type": "Noun",
-      "type_in_language": "Selfstandige naamwoord",
-      "phonetic": "[bəˈsənɪŋ]",
-      "sentence1": "Stil besinning stel die denker in staat om die lewe te begryp. (Quiet contemplation enables the thinker to comprehend life.)",
-      "sentence2": "Na maande van diep besinning het hy 'n nuwe lewensbeskouing gevind. (After months of deep reflection, he found a new outlook on life.)"
+      "type_in_language": "selfstandige naamwoord",
+      "meaning": "Camaraderie, comradeship, and warm loyalty shared among companions.",
+      "sentence1": "Hulle jarelange kameraadskap het elke uitdaging deurstaan. (Their years-long camaraderie weathered every challenge.)",
+      "sentence2": "Daar heers 'n warm gevoel van kameraadskap in die nuwe groep. (A warm feeling of camaraderie prevails in the new group.)"
     }
   ]
 }
