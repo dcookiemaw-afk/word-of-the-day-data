@@ -2,11 +2,11 @@
   "nuances": [
     {
       "language": "English",
-      "title": "Stationary vs Stationery",
+      "title": "Mitigate vs. Militate",
       "type": "Word Comparison",
-      "meaning": "Stationary means not moving or staying in one place, while stationery refers to writing materials like paper and envelopes.",
-      "nuance_explanation": "Despite being homophones, their spellings hold a helpful mnemonic: the 'e' in stationery stands for 'envelope,' whereas the 'a' in stationary stands for 'at a standstill.'",
-      "example_usage": "She bought elegant new stationery to write handwritten notes, while her car remained parked and stationary in the driveway."
+      "meaning": "To mitigate means to make less severe, while to militate means to have a substantial weight or effect against something.",
+      "nuance_explanation": "These two verbs sound strikingly similar and share a Latin root involving force, but 'mitigate' is about softening or reducing harm, whereas 'militate' acts as a formal barrier or deterrent that works against a specific outcome.",
+      "example_usage": "Good security practices will mitigate the risk of a breach, but poor network architecture will militate against any long-term stability."
     }
   ]
 }

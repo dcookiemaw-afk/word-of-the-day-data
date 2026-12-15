@@ -2,103 +2,103 @@
   "words": [
     {
       "language": "English",
-      "word": "fruitfulness",
-      "meaning": "The quality of producing much fruit or many results; abundant productivity.",
-      "type": "Noun",
-      "type_in_language": "noun",
-      "phonetic": "[ˈfruːtflʊsnəs]",
-      "sentence1": "We celebrated the fruitfulness of our orchard this autumn. (We celebrated the fruitfulness of our orchard this autumn.)",
-      "sentence2": "Her hard work ensured the fruitfulness of the community project. (Her hard work ensured the fruitfulness of the community project.)"
+      "word": "aesthetic",
+      "meaning": "Concerned with beauty or the appreciation of beauty",
+      "type": "Adjective",
+      "type_in_language": "adjective",
+      "phonetic": "[ɛsˈθɛtɪk]",
+      "sentence1": "The art gallery was designed with a striking modern aesthetic. (The art gallery was designed with a striking modern aesthetic.)",
+      "sentence2": "Her photography focuses on finding an aesthetic balance in everyday urban scenes. (Her photography focuses on finding an aesthetic balance in everyday urban scenes.)"
     },
     {
       "language": "Spanish",
-      "word": "abundancia",
-      "meaning": "A very large quantity of something; overflowing fullness.",
+      "word": "hermosura",
+      "meaning": "Beauty or loveliness",
       "type": "Noun",
       "type_in_language": "sustantivo",
-      "phonetic": "[a.βunˈdan.sja]",
-      "sentence1": "La cosecha trajo una gran abundancia de uvas este año. (The harvest brought a great abundance of grapes this year.)",
-      "sentence2": "Había alegría y abundancia en la mesa familiar. (There was joy and abundance at the family table.)"
+      "phonetic": "[eɾmoˈsuɾa]",
+      "sentence1": "La hermosura del paisaje alpino dejó a todos los turistas sin aliento. (The beauty of the alpine landscape left all the tourists breathless.)",
+      "sentence2": "Ella admiraba la hermosura clásica de las esculturas renacentistas. (She admired the classical beauty of the Renaissance sculptures.)"
     },
     {
       "language": "French",
-      "word": "fructification",
-      "meaning": "The bearing of fruit or profitable results.",
+      "word": "embellissement",
+      "meaning": "Embellishment or beautification",
       "type": "Noun",
       "type_in_language": "nom",
-      "phonetic": "[fʁyk.ti.fi.ka.sjɔ̃]",
-      "sentence1": "Nous attendons la fructification de nos efforts au jardin. (We await the bearing of fruit from our efforts in the garden.)",
-      "sentence2": "Ce projet marque la fructification d'une longue collaboration. (This project marks the fruition of a long collaboration.)"
+      "phonetic": "[ɑ̃.bɛ.lis.mɑ̃]",
+      "sentence1": "L'embellissement des jardins municipaux a attiré de nombreux visiteurs ce printemps. (The beautification of the municipal gardens attracted many visitors this spring.)",
+      "sentence2": "Il a consacré sa vie à l'embellissement des monuments historiques. (He dedicated his life to the beautification of historical monuments.)"
     },
     {
       "language": "German",
-      "word": "Fruchtbarkeit",
-      "meaning": "The state or quality of being fertile or productive.",
+      "word": "Schönheit",
+      "meaning": "Beauty",
       "type": "Noun",
       "type_in_language": "Nomen",
-      "phonetic": "[ˈfʁʊxtbaːɐ̯kaɪt]",
-      "sentence1": "Die Fruchtbarkeit des Bodens sorgte für eine reiche Ernte. (The fertility of the soil ensured a rich harvest.)",
-      "sentence2": "Wir bewunderten die Fruchtbarkeit der Apfelbäume. (We admired the fruitfulness of the apple trees.)"
+      "phonetic": "[ˈʃøːnhaɪt]",
+      "sentence1": "Die Schönheit der unberührten Natur ist tief beeindruckend. (The beauty of untouched nature is deeply impressive.)",
+      "sentence2": "Er suchte nach der reinen Schönheit in der abstrakten Malerei. (He searched for pure beauty in abstract painting.)"
     },
     {
       "language": "Japanese",
-      "word": "minori",
-      "meaning": "Ripening, bearing fruit, or achieving success.",
+      "word": "bi",
+      "meaning": "Beauty or art",
       "type": "Noun",
       "type_in_language": "meishi",
-      "phonetic": "[minoɾi]",
-      "sentence1": "Aki ni naru to akai mi no minori ga ooku naru. (When autumn comes, there is an abundance of red fruits ripening.)",
-      "sentence2": "Kera no doryoku ga minori wo mukaeta. (Their efforts have finally come to fruition.)"
+      "phonetic": "[biː]",
+      "sentence1": "Kono chokoku ni wa dokutoku no bi ga kanjirareru. (A unique beauty can be felt in this sculpture.)",
+      "sentence2": "Nihon no dento geijutsu ni wa shizen no bi ga ikasarete iru. (The beauty of nature is utilized in traditional Japanese arts.)"
     },
     {
       "language": "Italian",
-      "word": "ubertà",
-      "meaning": "Fruitfulness or abundance of the earth.",
+      "word": "splendore",
+      "meaning": "Splendor, radiance, or brilliance of beauty",
       "type": "Noun",
-      "type_in_language": "sostantivo",
-      "phonetic": "[uberˈta]",
-      "sentence1": "La terra mostrava tutta la sua ubertà dopo la pioggia. (The earth showed all its fruitfulness after the rain.)",
-      "sentence2": "I contadini ringraziavano per l'ubertà dei campi. (The farmers gave thanks for the abundance of the fields.)"
+      "type_in_language": "nome",
+      "phonetic": "[splenˈdore]",
+      "sentence1": "Il palazzo barocco fu restaurato in tutto il suo antico splendore. (The Baroque palace was restored to all its former splendor.)",
+      "sentence2": "La luce del tramonto esalta lo splendore di questa città d'arte. (The sunset light enhances the splendor of this art city.)"
     },
     {
       "language": "Chinese",
-      "word": "shouhuo",
-      "meaning": "Harvest, gathering crops, or gaining rewards.",
+      "word": "yi shu",
+      "meaning": "Art",
       "type": "Noun",
-      "type_in_language": "mingci",
-      "phonetic": "[ʂoʊ̯xu̯ɔ˥]",
-      "sentence1": "Jinnians de shouhuo feichang lianghao. (This year's harvest is exceptionally good.)",
-      "sentence2": "Tamen zai nongchang li xiangshou shouhuo de xiyue. (They enjoy the joy of harvest on the farm.)"
+      "type_in_language": "ming ci",
+      "phonetic": "[i˥ ʂu˥]",
+      "sentence1": "Zhe fu hua shi yi shu de jie zuo. (This painting is a masterpiece of art.)",
+      "sentence2": "Ta zai da xue li xiu xi le yi shu shi. (She studied art history at university.)"
     },
     {
       "language": "Korean",
-      "word": "sunsal",
-      "meaning": "Smoothly and abundantly growing or ripening.",
-      "type": "Adverb",
-      "type_in_language": "busa",
-      "phonetic": "[sun.sal]",
-      "sentence1": "GokSik-i sunsal-hi jara nam-gug-eseo chuk-bok-eul bat-ass-da. (The grains grew abundantly and received blessings from the land.)",
-      "sentence2": "Deul-pan-i sunsal-hi ik-eo ganeun moseub-i areumdap-da. (The sight of the fields ripening so smoothly is beautiful.)"
+      "word": "mihak",
+      "meaning": "Aesthetics or the study of beauty",
+      "type": "Noun",
+      "type_in_language": "myeongsa",
+      "phonetic": "[mi.hak]",
+      "sentence1": "I jakpum eun hanguk jeontong mihak eul daepyo hamnida. (This work represents traditional Korean aesthetics.)",
+      "sentence2": "Geu neun hyeondae misul ui mihak jeok gaechaeureul yeonguhanda. (He studies the aesthetic values of contemporary art.)"
     },
     {
       "language": "Khmer",
-      "word": "charoen",
-      "meaning": "Prosperity, growth, and thriving development.",
-      "type": "Verb",
-      "type_in_language": "kriyasap",
-      "phonetic": "[cɑː.rɔːn]",
-      "sentence1": "Srè-chamkar robsa puo-ke charoen la-or nasa pi-mkael. (Their farms are growing and thriving exceptionally well.)",
-      "sentence2": "Som aoy chivit anak charoen rung-roeung. (May your life prosper and flourish.)"
+      "word": "su-pea-leak",
+      "meaning": "Beauty, grace, or physical charm",
+      "type": "Noun",
+      "type_in_language": "noun",
+      "phonetic": "[supealɪək]",
+      "sentence1": "Su-pea-leak robsa preah racha vihear ney khmer chea moradok kambuja. (The beauty of the Khmer temple architecture is a Cambodian heritage.)",
+      "sentence2": "Neang mean su-pea-leak phka chhouk krob lak-kha-na. (She possesses the graceful beauty of a blooming lotus.)"
     },
     {
       "language": "Afrikaans",
-      "word": "vrugbaarheid",
-      "meaning": "The quality of being fertile or fruitful.",
+      "word": "skoonheid",
+      "meaning": "Beauty",
       "type": "Noun",
       "type_in_language": "selfstandige naamwoord",
-      "phonetic": "[ˈfrœχtbɑːrˌhɛit]",
-      "sentence1": "Die vrugbaarheid van die grond het 'n goeie oesgeleentheid gebring. (The fertility of the soil brought a good harvest opportunity.)",
-      "sentence2": "Boerevier die vrugbaarheid van hul landerye met blydskap. (Farmers celebrate the fruitfulness of their fields with joy.)"
+      "phonetic": "[ˈskʊn.ɦɛit]",
+      "sentence1": "Die natuurlike skoonheid van die Kaapse skiereiland is wêreldbekend. (The natural beauty of the Cape Peninsula is world-famous.)",
+      "sentence2": "Sy vind groot vreugde in die skoonheid van klassieke musiek. (She finds great joy in the beauty of classical music.)"
     }
   ]
 }
