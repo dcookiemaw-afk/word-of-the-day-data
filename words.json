@@ -2,103 +2,103 @@
   "words": [
     {
       "language": "English",
-      "word": "aesthetic",
-      "meaning": "Concerned with beauty or the appreciation of beauty",
-      "type": "Adjective",
-      "type_in_language": "adjective",
-      "phonetic": "[ɛsˈθɛtɪk]",
-      "sentence1": "The art gallery was designed with a striking modern aesthetic. (The art gallery was designed with a striking modern aesthetic.)",
-      "sentence2": "Her photography focuses on finding an aesthetic balance in everyday urban scenes. (Her photography focuses on finding an aesthetic balance in everyday urban scenes.)"
+      "word": "solace",
+      "meaning": "Comfort or consolation in a time of distress or sadness.",
+      "type": "Noun",
+      "type_in_language": "noun",
+      "phonetic": "[ˈsɒlɪs]",
+      "sentence1": "She found solace in the quiet garden during a difficult week (She found solace in the quiet garden during a difficult week).",
+      "sentence2": "Music often brings solace to an overwhelmed mind (Music often brings solace to an overwhelmed mind)."
     },
     {
       "language": "Spanish",
-      "word": "hermosura",
-      "meaning": "Beauty or loveliness",
+      "word": "madrugada",
+      "meaning": "The early morning hours, dawn, or daybreak.",
       "type": "Noun",
       "type_in_language": "sustantivo",
-      "phonetic": "[eɾmoˈsuɾa]",
-      "sentence1": "La hermosura del paisaje alpino dejó a todos los turistas sin aliento. (The beauty of the alpine landscape left all the tourists breathless.)",
-      "sentence2": "Ella admiraba la hermosura clásica de las esculturas renacentistas. (She admired the classical beauty of the Renaissance sculptures.)"
+      "phonetic": "[ma.ðɾuˈɣa.ða]",
+      "sentence1": "Me gusta caminar por la ciudad en la madrugada (I like to walk through the city at dawn).",
+      "sentence2": "El gallo canta antes de que llegue la madrugada (The rooster crows before daybreak arrives)."
     },
     {
       "language": "French",
-      "word": "embellissement",
-      "meaning": "Embellishment or beautification",
+      "word": "lumière",
+      "meaning": "The natural light that shines from the sun or illuminates things.",
       "type": "Noun",
       "type_in_language": "nom",
-      "phonetic": "[ɑ̃.bɛ.lis.mɑ̃]",
-      "sentence1": "L'embellissement des jardins municipaux a attiré de nombreux visiteurs ce printemps. (The beautification of the municipal gardens attracted many visitors this spring.)",
-      "sentence2": "Il a consacré sa vie à l'embellissement des monuments historiques. (He dedicated his life to the beautification of historical monuments.)"
+      "phonetic": "[ly.mjɛʁ]",
+      "sentence1": "La douce lumière du matin traverse la fenêtre (The gentle morning light passes through the window).",
+      "sentence2": "Il peint le paysage capturé par cette belle lumière (He paints the landscape captured by this beautiful light)."
     },
     {
       "language": "German",
-      "word": "Schönheit",
-      "meaning": "Beauty",
+      "word": "Augenblick",
+      "meaning": "A brief moment in time, an instant.",
       "type": "Noun",
-      "type_in_language": "Nomen",
-      "phonetic": "[ˈʃøːnhaɪt]",
-      "sentence1": "Die Schönheit der unberührten Natur ist tief beeindruckend. (The beauty of untouched nature is deeply impressive.)",
-      "sentence2": "Er suchte nach der reinen Schönheit in der abstrakten Malerei. (He searched for pure beauty in abstract painting.)"
+      "type_in_language": "Substantiv",
+      "phonetic": "[ˈaʊɡn̩ˌblɪk]",
+      "sentence1": "Bitte warten Sie einen kleinen Augenblick (Please wait a small moment).",
+      "sentence2": "Dieser schöne Augenblick wird für immer in Erinnerung bleiben (This beautiful moment will be remembered forever)."
     },
     {
       "language": "Japanese",
-      "word": "bi",
-      "meaning": "Beauty or art",
+      "word": "kokoro",
+      "meaning": "Heart, mind, and spirit viewed as an interconnected whole.",
       "type": "Noun",
       "type_in_language": "meishi",
-      "phonetic": "[biː]",
-      "sentence1": "Kono chokoku ni wa dokutoku no bi ga kanjirareru. (A unique beauty can be felt in this sculpture.)",
-      "sentence2": "Nihon no dento geijutsu ni wa shizen no bi ga ikasarete iru. (The beauty of nature is utilized in traditional Japanese arts.)"
+      "phonetic": "[kokoro]",
+      "sentence1": "Sono uta wa watashi no kokoro ni hibikimasu (That song resonates in my heart).",
+      "sentence2": "Shizuka na yoru wa kokoro o ochitsukaseru (A quiet night calms the mind)."
     },
     {
       "language": "Italian",
-      "word": "splendore",
-      "meaning": "Splendor, radiance, or brilliance of beauty",
+      "word": "chiaroscuro",
+      "meaning": "An artistic play of strong contrasts between light and dark.",
       "type": "Noun",
-      "type_in_language": "nome",
-      "phonetic": "[splenˈdore]",
-      "sentence1": "Il palazzo barocco fu restaurato in tutto il suo antico splendore. (The Baroque palace was restored to all its former splendor.)",
-      "sentence2": "La luce del tramonto esalta lo splendore di questa città d'arte. (The sunset light enhances the splendor of this art city.)"
+      "type_in_language": "sostantivo",
+      "phonetic": "[ˌkjaroˈskuːro]",
+      "sentence1": "Il pittore usa il chiaroscuro per dare profondità al dipinto (The painter uses chiaroscuro to give depth to the painting).",
+      "sentence2": "La foresta ha un affascinante effetto di chiaroscuro al tramonto (The forest has a fascinating chiaroscuro effect at sunset)."
     },
     {
       "language": "Chinese",
-      "word": "yi shu",
-      "meaning": "Art",
+      "word": "wanshang",
+      "meaning": "Evening or night time when daily life winds down.",
       "type": "Noun",
-      "type_in_language": "ming ci",
-      "phonetic": "[i˥ ʂu˥]",
-      "sentence1": "Zhe fu hua shi yi shu de jie zuo. (This painting is a masterpiece of art.)",
-      "sentence2": "Ta zai da xue li xiu xi le yi shu shi. (She studied art history at university.)"
+      "type_in_language": "mingci",
+      "phonetic": "[wǎn shàng]",
+      "sentence1": "Wanshang de yueguang hen mei (The evening moonlight is very beautiful).",
+      "sentence2": "Tamen zai wanshang yiqi zai gōngyuan sanbu (They take a walk together in the park in the evening)."
     },
     {
       "language": "Korean",
-      "word": "mihak",
-      "meaning": "Aesthetics or the study of beauty",
+      "word": "bada",
+      "meaning": "The vast ocean or sea that stretches out to the horizon.",
       "type": "Noun",
       "type_in_language": "myeongsa",
-      "phonetic": "[mi.hak]",
-      "sentence1": "I jakpum eun hanguk jeontong mihak eul daepyo hamnida. (This work represents traditional Korean aesthetics.)",
-      "sentence2": "Geu neun hyeondae misul ui mihak jeok gaechaeureul yeonguhanda. (He studies the aesthetic values of contemporary art.)"
+      "phonetic": "[pa.da]",
+      "sentence1": "Jumareun gajokgwa hamkke badae gassta (I went to the sea with my family on the weekend).",
+      "sentence2": "Puranhan bada boneun geosmaneurodo maeumi pyeonhaeunda (Just looking at the blue sea makes the mind peaceful)."
     },
     {
       "language": "Khmer",
-      "word": "su-pea-leak",
-      "meaning": "Beauty, grace, or physical charm",
+      "word": "tngai",
+      "meaning": "Day or sun, representing the light of daytime life.",
       "type": "Noun",
-      "type_in_language": "noun",
-      "phonetic": "[supealɪək]",
-      "sentence1": "Su-pea-leak robsa preah racha vihear ney khmer chea moradok kambuja. (The beauty of the Khmer temple architecture is a Cambodian heritage.)",
-      "sentence2": "Neang mean su-pea-leak phka chhouk krob lak-kha-na. (She possesses the graceful beauty of a blooming lotus.)"
+      "type_in_language": "kanam",
+      "phonetic": "[tŋaj]",
+      "sentence1": "Tngai nis ākās laor nas (The weather is very nice today).",
+      "sentence2": "Knhom trūv thvœ̆kār nov pel tngai (I need to work during the day)."
     },
     {
       "language": "Afrikaans",
-      "word": "skoonheid",
-      "meaning": "Beauty",
+      "word": "tuin",
+      "meaning": "A cultivated plot of ground where plants and flowers grow.",
       "type": "Noun",
       "type_in_language": "selfstandige naamwoord",
-      "phonetic": "[ˈskʊn.ɦɛit]",
-      "sentence1": "Die natuurlike skoonheid van die Kaapse skiereiland is wêreldbekend. (The natural beauty of the Cape Peninsula is world-famous.)",
-      "sentence2": "Sy vind groot vreugde in die skoonheid van klassieke musiek. (She finds great joy in the beauty of classical music.)"
+      "phonetic": "[tœy̆n]",
+      "sentence1": "Sy maak elke oggend haar tuin mooi skoon (She cleans up her garden nicely every morning).",
+      "sentence2": "Die groen tuin ruik vars na 'n ligte reënbui (The green garden smells fresh after a light rain shower)."
     }
   ]
 }

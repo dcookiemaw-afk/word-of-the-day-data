@@ -15,7 +15,8 @@
     "cordiality",
     "petrichor",
     "fruitfulness",
-    "aesthetic"
+    "aesthetic",
+    "solace"
   ],
   "Spanish": [
     "camaraderia",
@@ -33,7 +34,8 @@
     "fraternidad",
     "escarcha",
     "abundancia",
-    "hermosura"
+    "hermosura",
+    "madrugada"
   ],
   "French": [
     "camaraderie",
@@ -51,7 +53,8 @@
     "fraternite",
     "floraison",
     "fructification",
-    "embellissement"
+    "embellissement",
+    "lumière"
   ],
   "German": [
     "verbundenheit",
@@ -69,7 +72,8 @@
     "Zusammenhalt",
     "Morgenrot",
     "Fruchtbarkeit",
-    "Schönheit"
+    "Schönheit",
+    "Augenblick"
   ],
   "Japanese": [
     "kizuna",
@@ -87,7 +91,8 @@
     "tsunagari",
     "komorebi",
     "minori",
-    "bi"
+    "bi",
+    "kokoro"
   ],
   "Italian": [
     "affinita",
@@ -104,7 +109,8 @@
     "tranquillita",
     "fratellanza",
     "disgelo",
-    "splendore"
+    "splendore",
+    "chiaroscuro"
   ],
   "Chinese": [
     "ganqing",
@@ -122,7 +128,8 @@
     "qingyi",
     "shuangjiang",
     "shouhuo",
-    "yi shu"
+    "yi shu",
+    "wanshang"
   ],
   "Korean": [
     "jeong",
@@ -140,7 +147,8 @@
     "yudae",
     "danpung",
     "sunsal",
-    "mihak"
+    "mihak",
+    "bada"
   ],
   "Khmer": [
     "santifap",
@@ -158,7 +166,8 @@
     "chamnong",
     "rodeuv",
     "charoen",
-    "su-pea-leak"
+    "su-pea-leak",
+    "tngai"
   ],
   "Afrikaans": [
     "saamhorigheid",
@@ -175,6 +184,7 @@
     "gemoedsrus",
     "kameraadskap",
     "nagryp",
-    "skoonheid"
+    "skoonheid",
+    "tuin"
   ]
 }
