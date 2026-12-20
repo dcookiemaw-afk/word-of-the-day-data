@@ -16,7 +16,8 @@
     "petrichor",
     "fruitfulness",
     "aesthetic",
-    "solace"
+    "solace",
+    "nebula"
   ],
   "Spanish": [
     "camaraderia",
@@ -35,7 +36,8 @@
     "escarcha",
     "abundancia",
     "hermosura",
-    "madrugada"
+    "madrugada",
+    "nebulosa"
   ],
   "French": [
     "camaraderie",
@@ -54,7 +56,8 @@
     "floraison",
     "fructification",
     "embellissement",
-    "lumière"
+    "lumière",
+    "orbite"
   ],
   "German": [
     "verbundenheit",
@@ -73,7 +76,8 @@
     "Morgenrot",
     "Fruchtbarkeit",
     "Schönheit",
-    "Augenblick"
+    "Augenblick",
+    "Weltall"
   ],
   "Japanese": [
     "kizuna",
@@ -92,7 +96,8 @@
     "komorebi",
     "minori",
     "bi",
-    "kokoro"
+    "kokoro",
+    "uchuu"
   ],
   "Italian": [
     "affinita",
@@ -110,7 +115,8 @@
     "fratellanza",
     "disgelo",
     "splendore",
-    "chiaroscuro"
+    "chiaroscuro",
+    "cosmo"
   ],
   "Chinese": [
     "ganqing",
@@ -129,7 +135,8 @@
     "shuangjiang",
     "shouhuo",
     "yi shu",
-    "wanshang"
+    "wanshang",
+    "yuzhou"
   ],
   "Korean": [
     "jeong",
@@ -148,7 +155,8 @@
     "danpung",
     "sunsal",
     "mihak",
-    "bada"
+    "bada",
+    "eunhasu"
   ],
   "Khmer": [
     "santifap",
@@ -167,7 +175,8 @@
     "rodeuv",
     "charoen",
     "su-pea-leak",
-    "tngai"
+    "tngai",
+    "chakkraval"
   ],
   "Afrikaans": [
     "saamhorigheid",
@@ -185,6 +194,7 @@
     "kameraadskap",
     "nagryp",
     "skoonheid",
-    "tuin"
+    "tuin",
+    "heelal"
   ]
 }

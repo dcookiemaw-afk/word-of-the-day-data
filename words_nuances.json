@@ -2,11 +2,11 @@
   "nuances": [
     {
       "language": "English",
-      "title": "Wet Your Whistle",
-      "type": "Idiom & Origin",
-      "meaning": "To have a drink, typically an alcoholic beverage, before or during an activity.",
-      "nuance_explanation": "While modern usage simply means having a drink to quench thirst, the phrase originally referred to sharpening or 'wetting' the whistle-like reed of medieval wind instruments to produce a better sound.",
-      "example_usage": "Let's stop by the pub to wet our whistle before we start the long drive home."
+      "title": "Home In vs. Hone In",
+      "type": "Common Misconception",
+      "meaning": "To converge upon or narrow focus onto a specific target, distinct from sharpening a blade or refining a skill.",
+      "nuance_explanation": "Originating from aviation beacons and homing pigeons, the proper idiom is 'home in on'—meaning to zero in on an objective. Speakers frequently use 'hone in' by conflating targeting with the verb 'hone', which strictly means to sharpen an edge or perfect an ability over time.",
+      "example_usage": "Once the engineers filtered out the background signal noise, they were finally able to home in on the root cause of the system failure."
     }
   ]
 }

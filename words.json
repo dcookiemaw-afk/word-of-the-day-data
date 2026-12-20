@@ -2,103 +2,103 @@
   "words": [
     {
       "language": "English",
-      "word": "solace",
-      "meaning": "Comfort or consolation in a time of distress or sadness.",
+      "word": "nebula",
+      "meaning": "An interstellar cloud of dust, hydrogen, helium, and other ionized gases in outer space.",
       "type": "Noun",
-      "type_in_language": "noun",
-      "phonetic": "[ˈsɒlɪs]",
-      "sentence1": "She found solace in the quiet garden during a difficult week (She found solace in the quiet garden during a difficult week).",
-      "sentence2": "Music often brings solace to an overwhelmed mind (Music often brings solace to an overwhelmed mind)."
+      "type_in_language": "Noun",
+      "phonetic": "[ˈnɛbjʊlə]",
+      "sentence1": "The telescope captured a stunning view of the Orion nebula. (The telescope captured a stunning view of the Orion nebula.)",
+      "sentence2": "New stars are born from the dense core of a nebula. (New stars are born from the dense core of a nebula.)"
     },
     {
       "language": "Spanish",
-      "word": "madrugada",
-      "meaning": "The early morning hours, dawn, or daybreak.",
+      "word": "nebulosa",
+      "meaning": "An interstellar cloud of dust and gas in outer space.",
       "type": "Noun",
       "type_in_language": "sustantivo",
-      "phonetic": "[ma.ðɾuˈɣa.ða]",
-      "sentence1": "Me gusta caminar por la ciudad en la madrugada (I like to walk through the city at dawn).",
-      "sentence2": "El gallo canta antes de que llegue la madrugada (The rooster crows before daybreak arrives)."
+      "phonetic": "[neβuˈlosa]",
+      "sentence1": "Los astronomos observaron una nebulosa brillante en el cielo nocturno. (The astronomers observed a bright nebula in the night sky.)",
+      "sentence2": "Esa nebulosa se encuentra a miles de anos luz de la Tierra. (That nebula is located thousands of light-years from Earth.)"
     },
     {
       "language": "French",
-      "word": "lumière",
-      "meaning": "The natural light that shines from the sun or illuminates things.",
+      "word": "orbite",
+      "meaning": "The gravitationally curved trajectory of an object around a star, planet, or moon.",
       "type": "Noun",
-      "type_in_language": "nom",
-      "phonetic": "[ly.mjɛʁ]",
-      "sentence1": "La douce lumière du matin traverse la fenêtre (The gentle morning light passes through the window).",
-      "sentence2": "Il peint le paysage capturé par cette belle lumière (He paints the landscape captured by this beautiful light)."
+      "type_in_language": "nom feminin",
+      "phonetic": "[ɔʁ.bit]",
+      "sentence1": "La Terre suit une orbite elliptique autour du Soleil. (The Earth follows an elliptical orbit around the Sun.)",
+      "sentence2": "Le satellite artificiel a ete place en orbite basse. (The artificial satellite was placed in low Earth orbit.)"
     },
     {
       "language": "German",
-      "word": "Augenblick",
-      "meaning": "A brief moment in time, an instant.",
+      "word": "Weltall",
+      "meaning": "The entire cosmos or outer space with all its celestial bodies.",
       "type": "Noun",
       "type_in_language": "Substantiv",
-      "phonetic": "[ˈaʊɡn̩ˌblɪk]",
-      "sentence1": "Bitte warten Sie einen kleinen Augenblick (Please wait a small moment).",
-      "sentence2": "Dieser schöne Augenblick wird für immer in Erinnerung bleiben (This beautiful moment will be remembered forever)."
+      "phonetic": "[ˈvɛltˌʔal]",
+      "sentence1": "Das Weltall birgt unzahlige Geheimnisse und Galaxien. (The universe holds countless secrets and galaxies.)",
+      "sentence2": "Die Astronauten blickten mit Ehrfurcht in das endlose Weltall. (The astronauts looked with awe into the endless universe.)"
     },
     {
       "language": "Japanese",
-      "word": "kokoro",
-      "meaning": "Heart, mind, and spirit viewed as an interconnected whole.",
+      "word": "uchuu",
+      "meaning": "The cosmos, universe, or outer space.",
       "type": "Noun",
       "type_in_language": "meishi",
-      "phonetic": "[kokoro]",
-      "sentence1": "Sono uta wa watashi no kokoro ni hibikimasu (That song resonates in my heart).",
-      "sentence2": "Shizuka na yoru wa kokoro o ochitsukaseru (A quiet night calms the mind)."
+      "phonetic": "[ɯt͡ɕɨː]",
+      "sentence1": "Jinrui wa itsuka haruka na uchuu o tanken suru darou. (Humankind will someday explore the distant cosmos.)",
+      "sentence2": "Uchuu ni wa musuu no hoshi ga kagayaite imasu. (Countless stars are shining in the universe.)"
     },
     {
       "language": "Italian",
-      "word": "chiaroscuro",
-      "meaning": "An artistic play of strong contrasts between light and dark.",
+      "word": "cosmo",
+      "meaning": "The universe regarded as an orderly, harmonious whole.",
       "type": "Noun",
       "type_in_language": "sostantivo",
-      "phonetic": "[ˌkjaroˈskuːro]",
-      "sentence1": "Il pittore usa il chiaroscuro per dare profondità al dipinto (The painter uses chiaroscuro to give depth to the painting).",
-      "sentence2": "La foresta ha un affascinante effetto di chiaroscuro al tramonto (The forest has a fascinating chiaroscuro effect at sunset)."
+      "phonetic": "[ˈkɔzmo]",
+      "sentence1": "L'esplorazione del cosmo affascina scienziati e poeti da secoli. (The exploration of the cosmos has fascinated scientists and poets for centuries.)",
+      "sentence2": "I telescopi spaziali ci permettono di osservare gli angoli piu remoti del cosmo. (Space telescopes allow us to observe the most remote corners of the cosmos.)"
     },
     {
       "language": "Chinese",
-      "word": "wanshang",
-      "meaning": "Evening or night time when daily life winds down.",
+      "word": "yuzhou",
+      "meaning": "The universe or cosmos encompassing all existing matter and space.",
       "type": "Noun",
       "type_in_language": "mingci",
-      "phonetic": "[wǎn shàng]",
-      "sentence1": "Wanshang de yueguang hen mei (The evening moonlight is very beautiful).",
-      "sentence2": "Tamen zai wanshang yiqi zai gōngyuan sanbu (They take a walk together in the park in the evening)."
+      "phonetic": "[ŷ.ʈʂóʊ̯]",
+      "sentence1": "Kexuejia men zhengzai tance yuzhou de qiyuan. (Scientists are investigating the origin of the universe.)",
+      "sentence2": "Yuzhou de haohan rang ren gan dao zi shen de miaoxiao. (The vastness of the universe makes one feel how tiny we are.)"
     },
     {
       "language": "Korean",
-      "word": "bada",
-      "meaning": "The vast ocean or sea that stretches out to the horizon.",
+      "word": "eunhasu",
+      "meaning": "The Milky Way galaxy viewed as a radiant band in the night sky.",
       "type": "Noun",
       "type_in_language": "myeongsa",
-      "phonetic": "[pa.da]",
-      "sentence1": "Jumareun gajokgwa hamkke badae gassta (I went to the sea with my family on the weekend).",
-      "sentence2": "Puranhan bada boneun geosmaneurodo maeumi pyeonhaeunda (Just looking at the blue sea makes the mind peaceful)."
+      "phonetic": "[ɯnɦasʰu]",
+      "sentence1": "Bame haneureul bo-assdeoni eunhasuga seonmyeonghage bo-yeossda. (When I looked at the night sky, the Milky Way was clearly visible.)",
+      "sentence2": "Geudeureun eunhasu araeseo bamhaneureul gamsanghaessda. (They admired the night sky under the Milky Way.)"
     },
     {
       "language": "Khmer",
-      "word": "tngai",
-      "meaning": "Day or sun, representing the light of daytime life.",
+      "word": "chakkraval",
+      "meaning": "The universe, cosmos, or outer space.",
       "type": "Noun",
-      "type_in_language": "kanam",
-      "phonetic": "[tŋaj]",
-      "sentence1": "Tngai nis ākās laor nas (The weather is very nice today).",
-      "sentence2": "Knhom trūv thvœ̆kār nov pel tngai (I need to work during the day)."
+      "type_in_language": "neam",
+      "phonetic": "[cak.kraʔ.ʋaːl]",
+      "sentence1": "Manoussa cheat chong yul doeng ampi chakkraval thom theng nih. (Humanity desires to understand this immense universe.)",
+      "sentence2": "Pkay chea chroeun mean vottaman now knong chakkraval. (Many stars exist within the cosmos.)"
     },
     {
       "language": "Afrikaans",
-      "word": "tuin",
-      "meaning": "A cultivated plot of ground where plants and flowers grow.",
+      "word": "heelal",
+      "meaning": "The universe, cosmos, or totality of space and matter.",
       "type": "Noun",
       "type_in_language": "selfstandige naamwoord",
-      "phonetic": "[tœy̆n]",
-      "sentence1": "Sy maak elke oggend haar tuin mooi skoon (She cleans up her garden nicely every morning).",
-      "sentence2": "Die groen tuin ruik vars na 'n ligte reënbui (The green garden smells fresh after a light rain shower)."
+      "phonetic": "[ɦiəlˈɑl]",
+      "sentence1": "Sterrekundiges bestudeer die ontstaan van die heelal. (Astronomers study the origin of the universe.)",
+      "sentence2": "Daar is miljarde sterrestelsels in die onmeetlike heelal. (There are billions of galaxies in the immeasurable universe.)"
     }
   ]
 }
