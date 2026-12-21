@@ -2,11 +2,11 @@
   "nuances": [
     {
       "language": "English",
-      "title": "Home In vs. Hone In",
+      "title": "Beg the Question vs. Raise the Question",
       "type": "Common Misconception",
-      "meaning": "To converge upon or narrow focus onto a specific target, distinct from sharpening a blade or refining a skill.",
-      "nuance_explanation": "Originating from aviation beacons and homing pigeons, the proper idiom is 'home in on'—meaning to zero in on an objective. Speakers frequently use 'hone in' by conflating targeting with the verb 'hone', which strictly means to sharpen an edge or perfect an ability over time.",
-      "example_usage": "Once the engineers filtered out the background signal noise, they were finally able to home in on the root cause of the system failure."
+      "meaning": "'Begging the question' specifically denotes a logical fallacy where the premise assumes the conclusion, whereas 'raising the question' means introducing an inquiry or prompting discussion.",
+      "nuance_explanation": "In modern colloquial speech, 'begs the question' is frequently misused as a dramatic synonym for 'invites the obvious question.' In precise rhetorical and analytical contexts, however, confusing it with 'raising the question' mislabels an everyday inquiry as circular reasoning.",
+      "example_usage": "Stating that the new software will boost revenue because profitable companies use it begs the question, which naturally raises the question of whether our team can actually afford the onboarding costs."
     }
   ]
 }
