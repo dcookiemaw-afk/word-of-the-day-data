@@ -18,7 +18,8 @@
     "aesthetic",
     "solace",
     "nebula",
-    "Oneiric"
+    "Oneiric",
+    "bountifulness"
   ],
   "Spanish": [
     "camaraderia",
@@ -39,7 +40,8 @@
     "hermosura",
     "madrugada",
     "nebulosa",
-    "Lucero"
+    "Lucero",
+    "jovialidad"
   ],
   "French": [
     "camaraderie",
@@ -60,7 +62,8 @@
     "embellissement",
     "lumière",
     "orbite",
-    "Songe"
+    "Songe",
+    "jubilation"
   ],
   "German": [
     "verbundenheit",
@@ -81,7 +84,8 @@
     "Schönheit",
     "Augenblick",
     "Weltall",
-    "Sternschnuppe"
+    "Sternschnuppe",
+    "Fuelle"
   ],
   "Japanese": [
     "kizuna",
@@ -102,7 +106,8 @@
     "bi",
     "kokoro",
     "uchuu",
-    "Hoshizora"
+    "Hoshizora",
+    "houjou"
   ],
   "Italian": [
     "affinita",
@@ -122,7 +127,8 @@
     "splendore",
     "chiaroscuro",
     "cosmo",
-    "Firmamento"
+    "Firmamento",
+    "giocondita"
   ],
   "Chinese": [
     "ganqing",
@@ -143,7 +149,8 @@
     "yi shu",
     "wanshang",
     "yuzhou",
-    "Xingguang"
+    "Xingguang",
+    "xǐqì"
   ],
   "Korean": [
     "jeong",
@@ -164,7 +171,8 @@
     "mihak",
     "bada",
     "eunhasu",
-    "Byeolbit"
+    "Byeolbit",
+    "suhwak"
   ],
   "Khmer": [
     "santifap",
@@ -185,7 +193,8 @@
     "su-pea-leak",
     "tngai",
     "chakkraval",
-    "Soben"
+    "Soben",
+    "pro-oen"
   ],
   "Afrikaans": [
     "saamhorigheid",
@@ -205,6 +214,7 @@
     "skoonheid",
     "tuin",
     "heelal",
-    "Sterrelig"
+    "Sterrelig",
+    "welvaart"
   ]
 }

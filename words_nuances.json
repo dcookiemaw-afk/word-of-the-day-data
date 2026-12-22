@@ -2,11 +2,11 @@
   "nuances": [
     {
       "language": "English",
-      "title": "Beg the Question vs. Raise the Question",
-      "type": "Common Misconception",
-      "meaning": "'Begging the question' specifically denotes a logical fallacy where the premise assumes the conclusion, whereas 'raising the question' means introducing an inquiry or prompting discussion.",
-      "nuance_explanation": "In modern colloquial speech, 'begs the question' is frequently misused as a dramatic synonym for 'invites the obvious question.' In precise rhetorical and analytical contexts, however, confusing it with 'raising the question' mislabels an everyday inquiry as circular reasoning.",
-      "example_usage": "Stating that the new software will boost revenue because profitable companies use it begs the question, which naturally raises the question of whether our team can actually afford the onboarding costs."
+      "title": "Imply vs. Infer",
+      "type": "Word Comparison",
+      "meaning": "To imply is to suggest something without stating it outright, whereas to infer is to deduce or draw a conclusion from evidence or remarks.",
+      "nuance_explanation": "The distinction hinges on the direction of communication: the speaker or writer implies (transmitting a hint), while the listener or reader infers (receiving and interpreting that hint). Confusing the two reverses the roles of messenger and observer.",
+      "example_usage": "When the manager mentioned tightening budgets, she intended to imply that hiring was paused, but the team inferred that immediate layoffs were coming."
     }
   ]
 }
