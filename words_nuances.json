@@ -1,12 +1,16 @@
 {
   "nuances": [
     {
-      "language": "English",
-      "title": "Imply vs. Infer",
-      "type": "Word Comparison",
-      "meaning": "To imply is to suggest something without stating it outright, whereas to infer is to deduce or draw a conclusion from evidence or remarks.",
-      "nuance_explanation": "The distinction hinges on the direction of communication: the speaker or writer implies (transmitting a hint), while the listener or reader infers (receiving and interpreting that hint). Confusing the two reverses the roles of messenger and observer.",
-      "example_usage": "When the manager mentioned tightening budgets, she intended to imply that hiring was paused, but the team inferred that immediate layoffs were coming."
+      "nuances": [
+        {
+          "language": "English",
+          "title": "Cache vs. Couch",
+          "type": "Word Comparison",
+          "meaning": "A hidden storage space for items versus a piece of furniture for sitting.",
+          "nuance_explanation": "While 'cache' refers to a collection of items stored in a hidden or inaccessible place (often used in computing), it is frequently misspelled or confused in casual speech with 'couch', which is simply a sofa.",
+          "example_usage": "The squirrel maintained a secret cache of acorns under the porch."
+        }
+      ]
     }
   ]
 }

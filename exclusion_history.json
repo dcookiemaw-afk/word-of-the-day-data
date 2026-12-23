@@ -19,7 +19,8 @@
     "solace",
     "nebula",
     "Oneiric",
-    "bountifulness"
+    "bountifulness",
+    "resilience"
   ],
   "Spanish": [
     "camaraderia",
@@ -41,7 +42,8 @@
     "madrugada",
     "nebulosa",
     "Lucero",
-    "jovialidad"
+    "jovialidad",
+    "valenta"
   ],
   "French": [
     "camaraderie",
@@ -63,7 +65,8 @@
     "lumière",
     "orbite",
     "Songe",
-    "jubilation"
+    "jubilation",
+    "bravoure"
   ],
   "German": [
     "verbundenheit",
@@ -85,7 +88,8 @@
     "Augenblick",
     "Weltall",
     "Sternschnuppe",
-    "Fuelle"
+    "Fuelle",
+    "Entschlossenheit"
   ],
   "Japanese": [
     "kizuna",
@@ -107,7 +111,8 @@
     "kokoro",
     "uchuu",
     "Hoshizora",
-    "houjou"
+    "houjou",
+    "kikotsu"
   ],
   "Italian": [
     "affinita",
@@ -128,7 +133,8 @@
     "chiaroscuro",
     "cosmo",
     "Firmamento",
-    "giocondita"
+    "giocondita",
+    "valore"
   ],
   "Chinese": [
     "ganqing",
@@ -150,7 +156,8 @@
     "wanshang",
     "yuzhou",
     "Xingguang",
-    "xǐqì"
+    "xǐqì",
+    "gǔqì"
   ],
   "Korean": [
     "jeong",
@@ -172,7 +179,8 @@
     "bada",
     "eunhasu",
     "Byeolbit",
-    "suhwak"
+    "suhwak",
+    "gida"
   ],
   "Khmer": [
     "santifap",
@@ -194,7 +202,8 @@
     "tngai",
     "chakkraval",
     "Soben",
-    "pro-oen"
+    "pro-oen",
+    "vireak"
   ],
   "Afrikaans": [
     "saamhorigheid",
@@ -215,6 +224,7 @@
     "tuin",
     "heelal",
     "Sterrelig",
-    "welvaart"
+    "welvaart",
+    "deursettingsvermoë"
   ]
 }
