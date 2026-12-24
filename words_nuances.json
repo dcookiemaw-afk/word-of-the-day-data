@@ -1,16 +1,12 @@
 {
   "nuances": [
     {
-      "nuances": [
-        {
-          "language": "English",
-          "title": "Cache vs. Couch",
-          "type": "Word Comparison",
-          "meaning": "A hidden storage space for items versus a piece of furniture for sitting.",
-          "nuance_explanation": "While 'cache' refers to a collection of items stored in a hidden or inaccessible place (often used in computing), it is frequently misspelled or confused in casual speech with 'couch', which is simply a sofa.",
-          "example_usage": "The squirrel maintained a secret cache of acorns under the porch."
-        }
-      ]
+      "language": "English",
+      "title": "Historic vs. Historical",
+      "type": "Word Comparison",
+      "meaning": "Relating to past events, but with distinct thresholds of importance and relevance.",
+      "nuance_explanation": "'Historic' describes something momentous, famous, or significant in history (e.g., a historic treaty), whereas 'historical' simply means belonging to or pertaining to the past, whether significant or mundane (e.g., a historical document about grocery prices).",
+      "example_usage": "The museum acquired a collection of historical letters detailing everyday life in the nineteenth century, just in time for the mayor's historic announcement."
     }
   ]
 }
