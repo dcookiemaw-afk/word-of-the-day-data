@@ -2,11 +2,11 @@
   "nuances": [
     {
       "language": "English",
-      "title": "Historic vs. Historical",
+      "title": "Renegade vs. Renegado",
       "type": "Word Comparison",
-      "meaning": "Relating to past events, but with distinct thresholds of importance and relevance.",
-      "nuance_explanation": "'Historic' describes something momentous, famous, or significant in history (e.g., a historic treaty), whereas 'historical' simply means belonging to or pertaining to the past, whether significant or mundane (e.g., a historical document about grocery prices).",
-      "example_usage": "The museum acquired a collection of historical letters detailing everyday life in the nineteenth century, just in time for the mayor's historic announcement."
+      "meaning": "A person who deserts and betrays an organization, country, or set of principles, though historically carrying connotations of religious or cultural apostasy.",
+      "nuance_explanation": "While 'renegade' is the modern, widely used standard for a rebel or traitor, its archaic form 'renegado' specifically denoted someone who abandoned their faith to convert to Islam during the early modern era, reflecting a fascinating shift in how cultural and religious defiance morphed into general political nonconformity.",
+      "example_usage": "The studio executive branded the director a corporate renegade for financing his avant-garde film independently."
     }
   ]
 }

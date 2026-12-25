@@ -21,7 +21,8 @@
     "Oneiric",
     "bountifulness",
     "resilience",
-    "ecstasy"
+    "ecstasy",
+    "epiphany"
   ],
   "Spanish": [
     "camaraderia",
@@ -45,7 +46,8 @@
     "Lucero",
     "jovialidad",
     "valenta",
-    "júbilo"
+    "júbilo",
+    "gracia"
   ],
   "French": [
     "camaraderie",
@@ -69,7 +71,8 @@
     "Songe",
     "jubilation",
     "bravoure",
-    "ivresse"
+    "ivresse",
+    "gracieuseté"
   ],
   "German": [
     "verbundenheit",
@@ -93,7 +96,8 @@
     "Sternschnuppe",
     "Fuelle",
     "Entschlossenheit",
-    "Übermut"
+    "Übermut",
+    "Anmut"
   ],
   "Japanese": [
     "kizuna",
@@ -117,7 +121,8 @@
     "Hoshizora",
     "houjou",
     "kikotsu",
-    "tokimeki"
+    "tokimeki",
+    "yuuga"
   ],
   "Italian": [
     "affinita",
@@ -140,7 +145,8 @@
     "Firmamento",
     "giocondita",
     "valore",
-    "giubilo"
+    "giubilo",
+    "armonia"
   ],
   "Chinese": [
     "ganqing",
@@ -164,7 +170,8 @@
     "Xingguang",
     "xǐqì",
     "gǔqì",
-    "kuàilè"
+    "kuàilè",
+    "yǎzhì"
   ],
   "Korean": [
     "jeong",
@@ -188,7 +195,8 @@
     "Byeolbit",
     "suhwak",
     "gida",
-    "heung"
+    "heung",
+    "urim"
   ],
   "Khmer": [
     "santifap",
@@ -212,7 +220,8 @@
     "Soben",
     "pro-oen",
     "vireak",
-    "sâ-nhă"
+    "sâ-nhă",
+    "sopheap"
   ],
   "Afrikaans": [
     "saamhorigheid",
@@ -235,6 +244,7 @@
     "Sterrelig",
     "welvaart",
     "deursettingsvermoë",
-    "blydskap"
+    "blydskap",
+    "sierlikheid"
   ]
 }
