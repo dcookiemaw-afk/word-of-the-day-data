@@ -2,103 +2,103 @@
   "words": [
     {
       "language": "English",
-      "word": "epiphany",
-      "meaning": "A sudden moment of clear understanding or striking realization of beauty and truth.",
+      "word": "despair",
+      "meaning": "The complete loss or absence of hope",
       "type": "Noun",
       "type_in_language": "Noun",
-      "phonetic": "[ɪˈpɪfəni]",
-      "sentence1": "She experienced a profound epiphany while watching the sunrise over the mountains. (She experienced a profound epiphany while watching the sunrise over the mountains.)",
-      "sentence2": "The sculpture triggered an artistic epiphany that changed her entire creative direction. (The sculpture triggered an artistic epiphany that changed her entire creative direction.)"
+      "phonetic": "[dɪˈspɛər]",
+      "sentence1": "He felt a deep sense of despair when he heard the bad news. (He felt a deep sense of despair when he heard the bad news.)",
+      "sentence2": "She fought her way out of despair and found hope again. (She fought her way out of despair and found hope again.)"
     },
     {
       "language": "Spanish",
-      "word": "gracia",
-      "meaning": "A quality of pleasing appearance, elegance, or charm.",
+      "word": "esperanza",
+      "meaning": "Hope or expectation of something desired",
       "type": "Noun",
-      "type_in_language": "sustantivo",
-      "phonetic": "[ˈɡɾa.sja]",
-      "sentence1": "La bailarina se movia con una gracia inigualable sobre el escenario. (The dancer moved with unmatched grace on the stage.)",
-      "sentence2": "Aquel poema escrito a mano tenia una gracia especial que conmovio a todos. (That hand-written poem had a special charm that moved everyone.)"
+      "type_in_language": "Sustantivo",
+      "phonetic": "[es.peˈɾan.sa]",
+      "sentence1": "La esperanza es lo último que se pierde. (Hope is the last thing to be lost.)",
+      "sentence2": "Tengo mucha esperanza en nuestro futuro. (I have a lot of hope in our future.)"
     },
     {
       "language": "French",
-      "word": "gracieuseté",
-      "meaning": "Quality of being graceful, courteous, or pleasingly refined.",
+      "word": "tendresse",
+      "meaning": "Terness, affection, or gentleness of feeling",
       "type": "Noun",
-      "type_in_language": "nom",
-      "phonetic": "[ɡʁasjøzte]",
-      "sentence1": "La gracieuseté de ses mouvements captivait tous les spectateurs du theatre. (The gracefulness of her movements captivated all the theater spectators.)",
-      "sentence2": "Il accepta le compliment avec une grande gracieuseté. (He accepted the compliment with great graciousness.)"
+      "type_in_language": "Nom",
+      "phonetic": "[tɑ̃.dʁɛs]",
+      "sentence1": "Il a pris sa main avec beaucoup de tendresse. (He took her hand with a lot of tenderness.)",
+      "sentence2": "Ce poème est rempli de tendresse. (This poem is filled with tenderness.)"
     },
     {
       "language": "German",
-      "word": "Anmut",
-      "meaning": "Grace, charm, or loveliness of manner or form.",
+      "word": "Schwermut",
+      "meaning": "Melancholy, gloominess, or heavyheartedness",
       "type": "Noun",
-      "type_in_language": "Substantiv",
-      "phonetic": "[ˈanmuːt]",
-      "sentence1": "Die Tänzerin bewegte sich mit unglaublicher Anmut über die Bühne. (The dancer moved across the stage with incredible grace.)",
-      "sentence2": "Das historische Gebäude strahlt eine zeitlose Anmut aus. (The historical building radiates a timeless charm.)"
+      "type_in_language": "Nomen",
+      "phonetic": "[ˈʃveːɐ̯ˌmuːt]",
+      "sentence1": "Eine leise Schwermut lag über dem grauen Herbsttag. (A quiet melancholy lay over the gray autumn day.)",
+      "sentence2": "Musik half ihm, gegen die Schwermut anzukämpfen. (Music helped him fight against the melancholy.)"
     },
     {
       "language": "Japanese",
-      "word": "yuuga",
-      "meaning": "Graceful, elegant, or refined in aesthetic appeal.",
-      "type": "Adjective",
-      "type_in_language": "keiyoudoushi",
-      "phonetic": "[juːɡa]",
-      "sentence1": "Kanojo wa yuuga na ugoki de odorimashita. (She danced with graceful movements.)",
-      "sentence2": "Sono kimono wa totemo yuuga na dezain desu. (That kimono has a very elegant design.)"
+      "word": "kanashimi",
+      "meaning": "Sadness, sorrow, or grief",
+      "type": "Noun",
+      "type_in_language": "Meishi",
+      "phonetic": "[ka.na.ɕi.mi]",
+      "sentence1": "Kare wa kanashimi o koraete iru. (He is holding back his sadness.)",
+      "sentence2": "Kanashimi o norikoete mae o muku. (Overcoming sadness and looking forward.)"
     },
     {
       "language": "Italian",
-      "word": "armonia",
-      "meaning": "A pleasing combination of elements in visual art, music, or nature; harmony.",
+      "word": "malinconia",
+      "meaning": "Melancholy, sadness, or pensiveness",
       "type": "Noun",
-      "type_in_language": "sostantivo",
-      "phonetic": "[armoˈniːa]",
-      "sentence1": "I colori caldi del dipinto creavano una perfetta armonia visiva. (The warm colors of the painting created a perfect visual harmony.)",
-      "sentence2": "C'era una grande armonia tra le forme scultoree e il giardino circostante. (There was a great harmony between the sculptural forms and the surrounding garden.)"
+      "type_in_language": "Sostantivo",
+      "phonetic": "[ma.liŋ.koˈni.a]",
+      "sentence1": "Una dolce malinconia accompagnava i suoi pensieri. (A sweet melancholy accompanied his thoughts.)",
+      "sentence2": "La pioggia autunnale porta sempre un po' di malinconia. (The autumn rain always brings a bit of melancholy.)"
     },
     {
       "language": "Chinese",
-      "word": "yǎzhì",
-      "meaning": "Refined in taste, elegant, graceful, and artistic.",
-      "type": "Adjective",
-      "type_in_language": "xíngróngcí",
-      "phonetic": "[jà.ʐɨ̂]",
-      "sentence1": "Zhè jiàn cháshì de bùzhì fēicháng yǎzhì. (The decoration of this tea room is extremely elegant and refined.)",
-      "sentence2": "Tā de huàfēng jìngmì ér yǎzhì. (His painting style is serene and artistic.)"
+      "word": "beishang",
+      "meaning": "Grief, sadness, or sorrow",
+      "type": "Noun",
+      "type_in_language": "Mingci",
+      "phonetic": "[beɪ̯˥ ʂäŋ˥]",
+      "sentence1": "Ta de lian shang xian chu le bei shang de shen qing. (A look of sorrow appeared on his face.)",
+      "sentence2": "Women yao bangzhu ta zou chu bei shang. (We must help him walk out of the sorrow.)"
     },
     {
       "language": "Korean",
-      "word": "urim",
-      "meaning": "A state of beauty, dignity, or majesty.",
+      "word": "grium",
+      "meaning": "Yearning, longing, or missing someone",
       "type": "Noun",
-      "type_in_language": "myeongsa",
-      "phonetic": "[u.ɾim]",
-      "sentence1": "Geu yesulsuroun jepum eun unrim eul datgo isseotda. (That artistic product held a sense of dignity and beauty.)",
-      "sentence2": "Punggyeongui unrim i saramdureul gamdongshikyeotda. (The majesty of the landscape moved the people.)"
+      "type_in_language": "Myeongsa",
+      "phonetic": "[ɡuɾiu̯m]",
+      "sentence1": "Maeumeun griumeuro gadeuk cha issda. (The heart is full of yearning.)",
+      "sentence2": "Geu noraeneun jinnalui griumeul pyohyeonhanda. (That song expresses the longing for the past days.)"
     },
     {
       "language": "Khmer",
-      "word": "sopheap",
-      "meaning": "Gentleness, grace, beauty, and refinement.",
+      "word": "chuok",
+      "meaning": "Sadness or grief",
       "type": "Noun",
-      "type_in_language": "kuna neam",
-      "phonetic": "[soːpʰiəp]",
-      "sentence1": "Som-neak-tam ro-bsu-nh knea mean sopheap phka-la-or. (Their manner of speaking possessed a floral gentleness and grace.)",
-      "sentence2": "Ro-um-lo-ong ney ro-bam khmer ba-nh-jenh pi sopheap. (The essence of Khmer dance expresses pure beauty and grace.)"
+      "type_in_language": "Nam",
+      "phonetic": "[cuək]",
+      "sentence1": "Knhom mean aromm chuok pel ban leu khbaer nis. (I feel sad when I heard this news.)",
+      "sentence2": "Kar chuok ku trauv tae ban ka romloeung. (Sadness needs to be comforted.)"
     },
     {
       "language": "Afrikaans",
-      "word": "sierlikheid",
-      "meaning": "Gracefulness or elegance in form or movement.",
+      "word": "hartseer",
+      "meaning": "Sadness, sorrow, or grief",
       "type": "Noun",
-      "type_in_language": "selfstandige naamwoord",
-      "phonetic": "[ˈsiərləkɦəit]",
-      "sentence1": "Die danseres het met merkwaardige sierlikheid oor die verhoog beweeg. (The dancer moved across the stage with remarkable gracefulness.)",
-      "sentence2": "Die argitektuur van die ou gebou vertoon groot sierlikheid. (The architecture of the old building displays great elegance.)"
+      "type_in_language": "Selfstandige naamwoord",
+      "phonetic": "[ˈhɑːrt.seːr]",
+      "sentence1": "Sy het groot hartseer ervaar na die verlies. (She experienced great sadness after the loss.)",
+      "sentence2": "Trane is soms die taal van hartseer. (Tears are sometimes the language of sadness.)"
     }
   ]
 }
