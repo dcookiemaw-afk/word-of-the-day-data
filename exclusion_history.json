@@ -23,7 +23,8 @@
     "resilience",
     "ecstasy",
     "epiphany",
-    "despair"
+    "despair",
+    "Stoicism"
   ],
   "Spanish": [
     "camaraderia",
@@ -49,7 +50,8 @@
     "valenta",
     "júbilo",
     "gracia",
-    "esperanza"
+    "esperanza",
+    "Estoicismo"
   ],
   "French": [
     "camaraderie",
@@ -75,7 +77,8 @@
     "bravoure",
     "ivresse",
     "gracieuseté",
-    "tendresse"
+    "tendresse",
+    "Stoïcisme"
   ],
   "German": [
     "verbundenheit",
@@ -101,7 +104,8 @@
     "Entschlossenheit",
     "Übermut",
     "Anmut",
-    "Schwermut"
+    "Schwermut",
+    "Stoa"
   ],
   "Japanese": [
     "kizuna",
@@ -127,7 +131,8 @@
     "kikotsu",
     "tokimeki",
     "yuuga",
-    "kanashimi"
+    "kanashimi",
+    "Risei"
   ],
   "Italian": [
     "affinita",
@@ -152,7 +157,8 @@
     "valore",
     "giubilo",
     "armonia",
-    "malinconia"
+    "malinconia",
+    "Stoicismo"
   ],
   "Chinese": [
     "ganqing",
@@ -178,7 +184,8 @@
     "gǔqì",
     "kuàilè",
     "yǎzhì",
-    "beishang"
+    "beishang",
+    "Lixing"
   ],
   "Korean": [
     "jeong",
@@ -204,7 +211,8 @@
     "gida",
     "heung",
     "urim",
-    "grium"
+    "grium",
+    "Iseong"
   ],
   "Khmer": [
     "santifap",
@@ -230,7 +238,8 @@
     "vireak",
     "sâ-nhă",
     "sopheap",
-    "chuok"
+    "chuok",
+    "Ve-chha-na"
   ],
   "Afrikaans": [
     "saamhorigheid",
@@ -255,6 +264,7 @@
     "deursettingsvermoë",
     "blydskap",
     "sierlikheid",
-    "hartseer"
+    "hartseer",
+    "Stoïsyns"
   ]
 }
