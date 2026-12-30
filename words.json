@@ -2,103 +2,103 @@
   "words": [
     {
       "language": "English",
-      "word": "Stoicism",
-      "meaning": "An ancient Greek philosophy that teaches self-control, fortitude, and the avoidance of emotional extremes.",
+      "word": "bliss",
+      "meaning": "supreme happiness or joy",
       "type": "Noun",
       "type_in_language": "Noun",
-      "phonetic": "[ˈstoʊ.ɪ.zəm]",
-      "sentence1": "His stoicism during the crisis inspired everyone around him. (His emotional resilience during the crisis inspired everyone around him.)",
-      "sentence2": "Practicing stoicism helps maintain mental clarity amidst chaos. (Practicing emotional discipline helps maintain mental clarity amidst chaos.)"
+      "phonetic": "[blɪs]",
+      "sentence1": "She felt pure bliss when she heard the good news. (She felt pure bliss when she heard the good news.)",
+      "sentence2": "His smile was a picture of quiet bliss. (His smile was a picture of quiet bliss.)"
     },
     {
       "language": "Spanish",
-      "word": "Estoicismo",
-      "meaning": "A philosophical system holding that virtue is the highest good and advocating self-control.",
+      "word": "ternura",
+      "meaning": "tenderness, affection, or gentleness of feeling",
       "type": "Noun",
       "type_in_language": "Sustantivo",
-      "phonetic": "[es.toiˈsis.mo]",
-      "sentence1": "El estoicismo enseña a aceptar lo que no podemos cambiar. (Stoicism teaches us to accept what we cannot change.)",
-      "sentence2": "Ella enfrentó las dificultades con gran estoicismo. (She faced the hardships with great stoicism.)"
+      "phonetic": "[teɾˈnuɾa]",
+      "sentence1": "Miró al bebé con mucha ternura. (He looked at the baby with a lot of tenderness.)",
+      "sentence2": "Sus palabras estaban llenas de ternura. (Her words were full of tenderness.)"
     },
     {
       "language": "French",
-      "word": "Stoïcisme",
-      "meaning": "The philosophical doctrine of the Stoics, emphasizing endurance without complaint.",
+      "word": "lyrisme",
+      "meaning": "an emotional and expressive quality in art or speech",
       "type": "Noun",
       "type_in_language": "Nom",
-      "phonetic": "[stɔ.i.sism]",
-      "sentence1": "Il a accepté sa défaite avec un stoïcisme remarquable. (He accepted his defeat with remarkable stoicism.)",
-      "sentence2": "Le stoïcisme antique valorise la maîtrise de soi. (Ancient stoicism values self-mastery.)"
+      "phonetic": "[liʁism]",
+      "sentence1": "Ce poème est plein de lyrisme et de passion. (This poem is full of lyrical emotion and passion.)",
+      "sentence2": "Il parlait de son enfance avec un grand lyrisme. (He spoke of his childhood with great emotional expression.)"
     },
     {
       "language": "German",
-      "word": "Stoa",
-      "meaning": "An ancient Greek school of philosophy or the philosophical tradition associated with it.",
+      "word": "Inbrunst",
+      "meaning": "fervor, ardor, or intense emotional passion",
       "type": "Noun",
-      "type_in_language": "Nomen",
-      "phonetic": "[ˈʃtoːa]",
-      "sentence1": "Die Philosophie der Stoa prägte sein Denken. (The philosophy of Stoicism shaped his thinking.)",
-      "sentence2": "Er fand inneren Frieden durch die Lehren der Stoa. (He found inner peace through the teachings of Stoicism.)"
+      "type_in_language": "Substantiv",
+      "phonetic": "[ˈɪnˌbʁʊnst]",
+      "sentence1": "Sie betete inbrunstig für ihre Familie. (She prayed with intense fervor for her family.)",
+      "sentence2": "Seine Inbrunst bei der Rede bewegte alle Anwesenden. (His emotional fervor during the speech moved everyone present.)"
     },
     {
       "language": "Japanese",
-      "word": "Risei",
-      "meaning": "Reason, intellect, or the rational faculty of the mind.",
+      "word": "itoshisa",
+      "meaning": "deep affection, tenderness, or longing for someone dear",
       "type": "Noun",
       "type_in_language": "Meishi",
-      "phonetic": "[ɾʲise̞i]",
-      "sentence1": "Kanjo ni nagasarezu, risei o tamotsu koto ga daiji da. (It is important to maintain reason without being swept away by emotion.)",
-      "sentence2": "Kiki ni oite risei o ushinawanai you ni shita. (I made sure not to lose my reason in the crisis.)"
+      "phonetic": "[itoɕisa]",
+      "sentence1": "Kodomo o mite itoshisa ga komiageta. (Looking at the child, a deep wave of affection welled up inside.)",
+      "sentence2": "Sono shigusa ni itoshisa o omoidasu. (That gesture reminds me of such tenderness.)"
     },
     {
       "language": "Italian",
-      "word": "Stoicismo",
-      "meaning": "Philosophical school focusing on virtue, duty, and the mastery of passions.",
+      "word": "pathos",
+      "meaning": "a quality that evokes pity, sadness, or deep emotional resonance",
       "type": "Noun",
       "type_in_language": "Sostantivo",
-      "phonetic": "[stoiˈtʃiz.mo]",
-      "sentence1": "Lo stoicismo ricerca la serenità attraverso il controllo della mente. (Stoicism seeks serenity through control of the mind.)",
-      "sentence2": "Ha affrontato il dolore con stoicismo ammirevole. (He faced the pain with admirable stoicism.)"
+      "phonetic": "[ˈpaːtos]",
+      "sentence1": "La sua interpretazione aveva un forte pathos. (His performance had a strong emotional resonance.)",
+      "sentence2": "Ascoltò il racconto con grande pathos. (He listened to the story with deep emotional intensity.)"
     },
     {
       "language": "Chinese",
-      "word": "Lixing",
-      "meaning": "Rationality, reason, or rational thinking in philosophical contexts.",
+      "word": "reirang",
+      "meaning": "warmth of human feeling and affectionate kindness",
       "type": "Noun",
       "type_in_language": "Mingci",
-      "phonetic": "[lǐ xìng]",
-      "sentence1": "Zai fuzha de qingkuang xia, women xuyao baochi lixing. (In complex situations, we need to maintain rationality.)",
-      "sentence2": "Zhege zhexue guandianqiangdiao lixing de zuoyong. (This philosophical viewpoint emphasizes the role of reason.)"
+      "phonetic": "[rèi rǎng]",
+      "sentence1": "Ta de hua li man shi reirang. (Her words were full of warm emotional care.)",
+      "sentence2": "Zhe ge xiao zhen chongman le reirang. (This small town is filled with human warmth and affection.)"
     },
     {
       "language": "Korean",
-      "word": "Iseong",
-      "meaning": "Reason, intellect, or rationality as opposed to instinct or emotion.",
+      "word": "gamdong",
+      "meaning": "being deeply moved, touched, or emotionally stirred",
       "type": "Noun",
       "type_in_language": "Myeongsa",
-      "phonetic": "[i.sʰʌŋ]",
-      "sentence1": "Inmganeun gamseongboda iseongeul gajigo issda. (Humans possess reason rather than just emotion.)",
-      "sentence2": "Iseongjeogin pandani jigeumui munjeereul haegolhal su issda. (Rational judgment can solve the current problem.)"
+      "phonetic": "[kamdoŋ]",
+      "sentence1": "Geu yeonghwa reul bogo keun gamdong eul batatda. (I was deeply touched after watching that movie.)",
+      "sentence2": "Aideul ui pyeonji e gamdong hae nunmul i natda. (I shed tears, deeply moved by the children's letter.)"
     },
     {
       "language": "Khmer",
-      "word": "Ve-chha-na",
-      "meaning": "Discrimination, wisdom, or the power of discerning right from wrong.",
+      "word": "chheug",
+      "meaning": "anger, vexation, or heated emotional state",
       "type": "Noun",
-      "type_in_language": "Kam-nam",
-      "phonetic": "[ʋeːtɕʰana]",
-      "sentence1": "Chivit trov kar ve-chha-na knong kar phdal piet. (Life requires wisdom in making decisions.)",
-      "sentence2": "Koun-preas-hsa ve-chha-na thveu oy yerng dos-sraoh banh-ha. (Having wisdom helps us solve problems.)"
+      "type_in_language": "Nam",
+      "phonetic": "[cʰəəg]",
+      "sentence1": "Kbot kear chheug pel ban ljoek suor nih. (He got angry when he heard this question.)",
+      "sentence2": "Komsang kear chheug nou pel tver kar. (Control your emotions while working.)"
     },
     {
       "language": "Afrikaans",
-      "word": "Stoïsyns",
-      "meaning": "Stoic; showing impassive endurance of pain or hardship.",
-      "type": "Adjective",
-      "type_in_language": "Byvoeglike naamwoord",
-      "phonetic": "[stɔiˈsəi̯ns]",
-      "sentence1": "Hy het die slegte nuus op 'n stoïsynse manier aanvaar. (He accepted the bad news in a stoic manner.)",
-      "sentence2": "Haar stoïsynse houding het almal beïndruk. (Her stoic attitude impressed everyone.)"
+      "word": "deernis",
+      "meaning": "compassion, pity, or heartfelt empathy for others",
+      "type": "Noun",
+      "type_in_language": "Selfstandige naamwoord",
+      "phonetic": "[ˈdiə̯rnɪs]",
+      "sentence1": "Sy het groot deernis vir die armes gehad. (She had great compassion for the poor.)",
+      "sentence2": "Met baie deernis het hy die beseerde voël versorg. (With much empathy, he cared for the injured bird.)"
     }
   ]
 }
