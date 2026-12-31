@@ -2,11 +2,11 @@
   "nuances": [
     {
       "language": "English",
-      "title": "Flaunt vs. Flout",
+      "title": "Cache vs. Caching",
       "type": "Word Comparison",
-      "meaning": "'Flaunt' means to display something ostentatiously to attract attention, whereas 'flout' means to openly defy, mock, or disregard a rule or convention.",
-      "nuance_explanation": "Although both words project an attitude of brazenness, you flaunt things you want people to notice (like wealth or skill), but you flout established restrictions or social norms that you choose to ignore.",
-      "example_usage": "She chose not to flaunt her expensive jewelry at the meeting, yet she had no qualms about flouting the company's dress code policy."
+      "meaning": "A 'cache' is a hardware or software component that stores data for future requests, while 'caching' is the process of storing data in such a temporary storage area.",
+      "nuance_explanation": "While 'cache' functions as a noun representing the repository itself, 'caching' is the active verb describing the operation of saving that data to improve retrieval speed. People often blur the two when discussing computer performance or memory management.",
+      "example_usage": "Clearing your browser's caching mechanism will force it to download the newest version of the website."
     }
   ]
 }

@@ -25,7 +25,8 @@
     "epiphany",
     "despair",
     "Stoicism",
-    "bliss"
+    "bliss",
+    "Epiphany"
   ],
   "Spanish": [
     "camaraderia",
@@ -53,7 +54,8 @@
     "gracia",
     "esperanza",
     "Estoicismo",
-    "ternura"
+    "ternura",
+    "Morriña"
   ],
   "French": [
     "camaraderie",
@@ -81,7 +83,8 @@
     "gracieuseté",
     "tendresse",
     "Stoïcisme",
-    "lyrisme"
+    "lyrisme",
+    "Sérénité"
   ],
   "German": [
     "verbundenheit",
@@ -137,7 +140,8 @@
     "yuuga",
     "kanashimi",
     "Risei",
-    "itoshisa"
+    "itoshisa",
+    "Makoto"
   ],
   "Italian": [
     "affinita",
@@ -164,7 +168,8 @@
     "armonia",
     "malinconia",
     "Stoicismo",
-    "pathos"
+    "pathos",
+    "Equilibrio"
   ],
   "Chinese": [
     "ganqing",
@@ -192,7 +197,8 @@
     "yǎzhì",
     "beishang",
     "Lixing",
-    "reirang"
+    "reirang",
+    "Wùxìng"
   ],
   "Korean": [
     "jeong",
@@ -220,7 +226,8 @@
     "urim",
     "grium",
     "Iseong",
-    "gamdong"
+    "gamdong",
+    "Daldalham"
   ],
   "Khmer": [
     "santifap",
@@ -248,7 +255,8 @@
     "sopheap",
     "chuok",
     "Ve-chha-na",
-    "chheug"
+    "chheug",
+    "Sam-neat"
   ],
   "Afrikaans": [
     "saamhorigheid",
@@ -275,6 +283,7 @@
     "sierlikheid",
     "hartseer",
     "Stoïsyns",
-    "deernis"
+    "deernis",
+    "Gemoedsrus"
   ]
 }
