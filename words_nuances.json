@@ -2,11 +2,11 @@
   "nuances": [
     {
       "language": "English",
-      "title": "Cache vs. Caching",
+      "title": "Presumptive vs. Presumptuous",
       "type": "Word Comparison",
-      "meaning": "A 'cache' is a hardware or software component that stores data for future requests, while 'caching' is the process of storing data in such a temporary storage area.",
-      "nuance_explanation": "While 'cache' functions as a noun representing the repository itself, 'caching' is the active verb describing the operation of saving that data to improve retrieval speed. People often blur the two when discussing computer performance or memory management.",
-      "example_usage": "Clearing your browser's caching mechanism will force it to download the newest version of the website."
+      "meaning": "'Presumptive' describes something assumed to be true or likely based on reasonable evidence, whereas 'presumptuous' describes behavior that is excessively bold, arrogant, or oversteps social boundaries.",
+      "nuance_explanation": "While both originate from the verb 'presume', 'presumptive' is an objective assessment of probability (such as a 'presumptive nominee'), whereas 'presumptuous' is an interpersonal critique condemning someone for taking unwarranted liberties.",
+      "example_usage": "It was rather presumptuous of Julian to announce his plans for the department before he had even been formally named the presumptive director."
     }
   ]
 }

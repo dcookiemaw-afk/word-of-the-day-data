@@ -2,103 +2,108 @@
   "words": [
     {
       "language": "English",
-      "word": "Epiphany",
-      "meaning": "A moment of sudden and great realization or revelation.",
+      "word": "cornucopia",
+      "meaning": "An abundant supply of good things, traditionally depicted as a goat's horn overflowing with fruit, grain, and flowers symbolizing a bountiful harvest and joyful plenty.",
       "type": "Noun",
       "type_in_language": "Noun",
-      "phonetic": "[ɪˈpɪfəni]",
-      "sentence1": "She had an epiphany about her life path while reading under the old oak tree.",
-      "sentence2": "The scientific breakthrough came as a sudden epiphany during a quiet morning walk."
+      "phonetic": "[ˌkɔːrnjuˈkoʊpiə]",
+      "sentence1": "The autumn festival table presented a vibrant cornucopia of newly picked apples, squash, and freshly baked bread. (The autumn festival table presented a vibrant cornucopia of newly picked apples, squash, and freshly baked bread.)",
+      "sentence2": "Farmers gathered at dusk to celebrate the season with a cornucopia of music, wine, and laughter. (Farmers gathered at dusk to celebrate the season with a cornucopia of music, wine, and laughter.)"
     },
     {
       "language": "Spanish",
-      "word": "Morriña",
-      "meaning": "A deep feeling of melancholy, homesickness, or yearning for one's homeland.",
+      "word": "alborozo",
+      "meaning": "An extraordinary, festive joy or exuberant rejoicing often expressed outwardly in celebration.",
       "type": "Noun",
       "type_in_language": "Sustantivo",
-      "phonetic": "[moˈriɲa]",
-      "sentence1": "Cuando viaja lejos por mucho tiempo, siente una profunda morriña por su tierra natal. (When he travels far for a long time, he feels a deep homesickness for his homeland.)",
-      "sentence2": "La vieja canción despertó en ella una gran morriña de su infancia. (The old song awakened in her a great nostalgia for her childhood.)"
+      "phonetic": "[al.βoˈɾo.so]",
+      "sentence1": "El pueblo entero se lleno de alborozo cuando terminaron de recolectar los campos dorados. (The entire town was filled with great joy when they finished reaping the golden fields.)",
+      "sentence2": "Los campesinos cantaban con alborozo al ver las carretas repletas de grano. (The farmers sang with exuberant joy upon seeing the carts overflowing with grain.)",
+      "script": "Latin"
     },
     {
       "language": "French",
-      "word": "Sérénité",
-      "meaning": "The state of being calm, peaceful, and untroubled.",
+      "word": "moisson",
+      "meaning": "The harvest or reaping of mature agricultural crops, along with the season and yield thereof.",
       "type": "Noun",
       "type_in_language": "Nom",
-      "phonetic": "[se.ʁe.ni.te]",
-      "sentence1": "Le jardin zen offre une parfaite sérénité à ceux qui le visitent. (The zen garden offers perfect serenity to those who visit it.)",
-      "sentence2": "Il a retrouvé sa sérénité après avoir médité pendant une heure. (He found his serenity again after meditating for an hour.)"
+      "phonetic": "[mwaˈsɔ̃]",
+      "sentence1": "Apres des semaines de labeur, la moisson doree a enfin ete rassemblee dans les granges. (After weeks of labor, the golden harvest was finally gathered in the barns.)",
+      "sentence2": "Le village a fete une moisson abondante avec des danses et des banquets partages. (The village celebrated an abundant harvest with shared dances and feasts.)",
+      "script": "Latin"
     },
     {
       "language": "German",
-      "word": "Zuversicht",
-      "meaning": "Confident hope, optimism, and assurance.",
+      "word": "Frohsinn",
+      "meaning": "Cheerfulness, lightheartedness, and a joyous, optimistic disposition.",
       "type": "Noun",
-      "type_in_language": "Nomen",
-      "phonetic": "[ˈtsuːfɐˌzɪçt]",
-      "sentence1": "Mit großer Zuversicht blickte sie auf die bevorstehenden Prüfungen. (With great confidence, she looked forward to the upcoming exams.)",
-      "sentence2": "Seine Worte gaben der ganzen Gruppe neue Zuversicht in schwierigen Zeiten. (His words gave the whole group new hope in difficult times.)"
+      "type_in_language": "Substantiv",
+      "phonetic": "[ˈfʁoːˌzɪn]",
+      "sentence1": "Zur Feier der reichen Feldfruchte herrschte ein ansteckender Frohsinn im ganzen Dorf. (To celebrate the rich crops of the field, an infectious cheerfulness prevailed throughout the whole village.)",
+      "sentence2": "Mit Musik und Frohsinn teilten die Nachbarn die Gaben des herbstlichen Gartens. (With music and cheerfulness, the neighbors shared the gifts of the autumn garden.)",
+      "script": "Latin"
     },
     {
       "language": "Japanese",
-      "word": "Makoto",
-      "meaning": "Sincerity, truth, and genuine devotion of heart.",
+      "word": "shukaku",
+      "meaning": "Harvesting or gathering in mature crops; also the yield and fruits of diligent cultivation.",
       "type": "Noun",
       "type_in_language": "Meishi",
-      "phonetic": "[makoto]",
-      "sentence1": "Kare no kotoba ni wa makoto ga kanjirareru. (His words convey a sense of true sincerity.)",
-      "sentence2": "Makoto o motte hito to接 suru koto ga taisetsu da. (It is important to deal with people with sincerity.)"
+      "phonetic": "[ɕɯːkaꜜkɯ]",
+      "sentence1": "Aki no shukaku o iwau matsuri de mura wa yorokobi ni afureta. (The village overflowed with joy during the festival celebrating the autumn harvest.)",
+      "sentence2": "Kotoshi no kome no shukaku wa subarashiku, minna ga egao ni natta. (This year's rice harvest was wonderful, and everyone broke into smiles.)"
     },
     {
       "language": "Italian",
-      "word": "Equilibrio",
-      "meaning": "A state of intellectual or emotional balance and stability.",
+      "word": "letizia",
+      "meaning": "A deep, radiant gladness, joy, or festive serenity.",
       "type": "Noun",
-      "type_in_language": "Nome",
-      "phonetic": "[ekwiˈliːbrjo]",
-      "sentence1": "Trovare il giusto equilibrio tra lavoro e vita privata è fondamentale per la filosofia di vita. (Finding the right balance between work and private life is fundamental to a philosophy of life.)",
-      "sentence2": "Il saggio mantiene sempre il proprio equilibrio di fronte alle avversità. (The wise person always maintains their balance in the face of adversity.)"
+      "type_in_language": "Sostantivo",
+      "phonetic": "[leˈtit.tsja]",
+      "sentence1": "I vignaioli brindavano con letizia mentre pigiavano i grappoli maturi. (The winemakers toasted with gladness while pressing the ripe grape clusters.)",
+      "sentence2": "La letizia dell'autunno si rifletteva sulle tavole colme di pane e castagne. (The joy of autumn was reflected across tables laden with bread and chestnuts.)",
+      "script": "Latin"
     },
     {
       "language": "Chinese",
-      "word": "Wùxìng",
-      "meaning": "Natural spiritual awareness, capacity for understanding profound truths.",
+      "word": "qiushou",
+      "meaning": "The autumn harvest; the seasonal reaping of crops and celebration of grain collection.",
       "type": "Noun",
       "type_in_language": "Mingci",
-      "phonetic": "[wù xìng]",
-      "sentence1": "Ta de wuxing hen gao, yi ting jiu mingbai le zhege zhexue daoli. (His spiritual comprehension is very high; he understood this philosophical principle as soon as he heard it.)",
-      "sentence2": "Xuexi zhexue xuyao yi ding de wuxing yu siwei nengli. (Studying philosophy requires a certain degree of innate insight and thinking ability.)"
+      "phonetic": "[tɕʰjoʊ̯˥ ʂoʊ̯˥]",
+      "sentence1": "Qiushou shijie, nongmin men zai tiandi li changzhe ge shouge daogu. (During the autumn harvest season, farmers sang songs in the fields while reaping rice.)",
+      "sentence2": "Yinian yidu de qiushou gei xiangcun dailai le wuqun de huanxiao. (The annual autumn harvest brought endless laughter and joy to the village.)"
     },
     {
       "language": "Korean",
-      "word": "Daldalham",
-      "meaning": "A sweet, comforting warmth and gentle tenderness in life.",
+      "word": "pungnyeon",
+      "meaning": "A bumper year; an abundant harvest year overflowing with produce and celebration.",
       "type": "Noun",
       "type_in_language": "Myeongsa",
-      "phonetic": "[daldaɾham]",
-      "sentence1": "I chasae aneseo neukkineun daldalhami maeumeul pyeonanhage handa. (The sweet warmth felt in this tea house makes the heart peaceful.)",
-      "sentence2": "Ilsangui soso han daldalhami salmui uimiwa chohwahrul irunda. (The small sweet warmth of everyday life creates harmony with the meaning of life.)"
+      "phonetic": "[pʰuŋnjʌn]",
+      "sentence1": "Deulpanui hwanggeumbit bakkul boneun nongbudeureun pungnyeoneul yegamhago gippeohada. (Seeing the golden fields, the farmers foresaw a bumper harvest and rejoiced.)",
+      "sentence2": "Pungnyeoneul chukhahagi wihae maeul saramdeuri moyeo pungmulnorireul jeulgida. (To celebrate the year of abundance, the villagers gathered to enjoy traditional celebratory drumming.)"
     },
     {
       "language": "Khmer",
-      "word": "Sam-neat",
-      "meaning": "Clarity, purity of mind, and bright awakening.",
+      "word": "omnor",
+      "meaning": "Joy, gladness, rejoicing, and thankful celebration.",
       "type": "Noun",
-      "type_in_language": "Nam-nuoh",
-      "phonetic": "[samniət]",
-      "sentence1": "Kar Chiv-vit brab-pro-lean sam-neat knong jit piros-sach. (Living a pure life brings clarity to a noble mind.)",
-      "sentence2": "Sadeas sam-neat jroum-jroum chol mouy kar chol-cheh panya. (Bright clarity merges deeply with the acquisition of wisdom.)"
+      "type_in_language": "Neam",
+      "phonetic": "[ʔɑmˈnɑː]",
+      "sentence1": "Neak srok mean omnor chea khlang pel chrot srov ban phol chroeun. (The villagers experienced immense joy when they harvested plenty of rice.)",
+      "sentence2": "Pithi chlang phol srov trov ban thveu laeng doy krup knea phenh doy omnor. (The rice crop celebration ceremony was held with everyone filled with gladness.)"
     },
     {
       "language": "Afrikaans",
-      "word": "Gemoedsrus",
-      "meaning": "Peace of mind, tranquility, and mental calmness.",
+      "word": "oes",
+      "meaning": "The harvest; the yield or process of gathering in mature crops from the land.",
       "type": "Noun",
       "type_in_language": "Selfstandige naamwoord",
-      "phonetic": "[xəˈmuts.rəs]",
-      "sentence1": "Om in die natuur te stap bring 'n diep gevoel van gemoedsrus. (Walking in nature brings a deep sense of peace of mind.)",
-      "sentence2": "Ware wysheid begin met die vind van jou eie innerlike gemoedsrus. (True wisdom begins with finding your own inner peace of mind.)"
+      "phonetic": "[us]",
+      "sentence1": "Die boere het die ryk oes van koring met groot dankbaarheid ingesamel. (The farmers gathered the rich harvest of wheat with great thankfulness.)",
+      "sentence2": "Na maande se harde werk het die hele gemeenskap die suksesvolle oes gevier. (After months of hard work, the whole community celebrated the successful harvest.)",
+      "script": "Latin"
     }
   ]
 }
