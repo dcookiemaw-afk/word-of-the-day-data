@@ -27,7 +27,8 @@
     "Stoicism",
     "bliss",
     "Epiphany",
-    "cornucopia"
+    "cornucopia",
+    "effulgence"
   ],
   "Spanish": [
     "camaraderia",
@@ -57,7 +58,8 @@
     "Estoicismo",
     "ternura",
     "Morriña",
-    "alborozo"
+    "alborozo",
+    "lozanía"
   ],
   "French": [
     "camaraderie",
@@ -87,7 +89,8 @@
     "Stoïcisme",
     "lyrisme",
     "Sérénité",
-    "moisson"
+    "moisson",
+    "efflorescence"
   ],
   "German": [
     "verbundenheit",
@@ -116,7 +119,8 @@
     "Schwermut",
     "Stoa",
     "Inbrunst",
-    "Frohsinn"
+    "Frohsinn",
+    "Pracht"
   ],
   "Japanese": [
     "kizuna",
@@ -146,7 +150,8 @@
     "Risei",
     "itoshisa",
     "Makoto",
-    "shukaku"
+    "shukaku",
+    "yuubi"
   ],
   "Italian": [
     "affinita",
@@ -175,7 +180,8 @@
     "Stoicismo",
     "pathos",
     "Equilibrio",
-    "letizia"
+    "letizia",
+    "venustà"
   ],
   "Chinese": [
     "ganqing",
@@ -205,7 +211,8 @@
     "Lixing",
     "reirang",
     "Wùxìng",
-    "qiushou"
+    "qiushou",
+    "qīngxīn"
   ],
   "Korean": [
     "jeong",
@@ -235,7 +242,8 @@
     "Iseong",
     "gamdong",
     "Daldalham",
-    "pungnyeon"
+    "pungnyeon",
+    "cham-mat"
   ],
   "Khmer": [
     "santifap",
@@ -294,6 +302,7 @@
     "Stoïsyns",
     "deernis",
     "Gemoedsrus",
-    "oes"
+    "oes",
+    "luister"
   ]
 }

@@ -2,108 +2,103 @@
   "words": [
     {
       "language": "English",
-      "word": "cornucopia",
-      "meaning": "An abundant supply of good things, traditionally depicted as a goat's horn overflowing with fruit, grain, and flowers symbolizing a bountiful harvest and joyful plenty.",
+      "word": "effulgence",
+      "meaning": "a radiant brilliance or shining beauty",
       "type": "Noun",
-      "type_in_language": "Noun",
-      "phonetic": "[ˌkɔːrnjuˈkoʊpiə]",
-      "sentence1": "The autumn festival table presented a vibrant cornucopia of newly picked apples, squash, and freshly baked bread. (The autumn festival table presented a vibrant cornucopia of newly picked apples, squash, and freshly baked bread.)",
-      "sentence2": "Farmers gathered at dusk to celebrate the season with a cornucopia of music, wine, and laughter. (Farmers gathered at dusk to celebrate the season with a cornucopia of music, wine, and laughter.)"
+      "type_in_language": "noun",
+      "phonetic": "[ɪˈfʌldʒəns]",
+      "sentence1": "The effulgence of the morning sun illuminated the valley with breathtaking color. (The effulgence of the morning sun illuminated the valley with breathtaking color.)",
+      "sentence2": "Artists strive to capture the rare effulgence of twilight in their paintings. (Artists strive to capture the rare effulgence of twilight in their paintings.)"
     },
     {
       "language": "Spanish",
-      "word": "alborozo",
-      "meaning": "An extraordinary, festive joy or exuberant rejoicing often expressed outwardly in celebration.",
+      "word": "lozanía",
+      "meaning": "freshness, lushness, or youthful beauty and vigor",
       "type": "Noun",
-      "type_in_language": "Sustantivo",
-      "phonetic": "[al.βoˈɾo.so]",
-      "sentence1": "El pueblo entero se lleno de alborozo cuando terminaron de recolectar los campos dorados. (The entire town was filled with great joy when they finished reaping the golden fields.)",
-      "sentence2": "Los campesinos cantaban con alborozo al ver las carretas repletas de grano. (The farmers sang with exuberant joy upon seeing the carts overflowing with grain.)",
-      "script": "Latin"
+      "type_in_language": "sustantivo",
+      "phonetic": "[losaˈni.a]",
+      "sentence1": "La lozanía de las flores silvestres embellece el jardín botánico. (The lush freshness of the wild flowers beautifies the botanical garden.)",
+      "sentence2": "El poeta admiraba la lozanía de los campos en primavera. (The poet admired the youthful vigor of the fields in spring.)"
     },
     {
       "language": "French",
-      "word": "moisson",
-      "meaning": "The harvest or reaping of mature agricultural crops, along with the season and yield thereof.",
+      "word": "efflorescence",
+      "meaning": "the state or a period of being in bloom, blossoming beauty",
       "type": "Noun",
-      "type_in_language": "Nom",
-      "phonetic": "[mwaˈsɔ̃]",
-      "sentence1": "Apres des semaines de labeur, la moisson doree a enfin ete rassemblee dans les granges. (After weeks of labor, the golden harvest was finally gathered in the barns.)",
-      "sentence2": "Le village a fete une moisson abondante avec des danses et des banquets partages. (The village celebrated an abundant harvest with shared dances and feasts.)",
-      "script": "Latin"
+      "type_in_language": "nom",
+      "phonetic": "[e.flɔ.ʁɛ.sɑ̃s]",
+      "sentence1": "Cette toile capture l'efflorescence d'un printemps parisien. (This canvas captures the blossoming beauty of a Parisian spring.)",
+      "sentence2": "L'efflorescence des roses rouges embaume toute la galerie d'art. (The blooming of the red roses perfumes the entire art gallery.)"
     },
     {
       "language": "German",
-      "word": "Frohsinn",
-      "meaning": "Cheerfulness, lightheartedness, and a joyous, optimistic disposition.",
+      "word": "Pracht",
+      "meaning": "splendor, magnificence, or visual glory",
       "type": "Noun",
-      "type_in_language": "Substantiv",
-      "phonetic": "[ˈfʁoːˌzɪn]",
-      "sentence1": "Zur Feier der reichen Feldfruchte herrschte ein ansteckender Frohsinn im ganzen Dorf. (To celebrate the rich crops of the field, an infectious cheerfulness prevailed throughout the whole village.)",
-      "sentence2": "Mit Musik und Frohsinn teilten die Nachbarn die Gaben des herbstlichen Gartens. (With music and cheerfulness, the neighbors shared the gifts of the autumn garden.)",
-      "script": "Latin"
+      "type_in_language": "Nomen",
+      "phonetic": "[pʁaxt]",
+      "sentence1": "Die Pracht der historischen Barockarchitektur versetzte die Besucher in Staunen. (The splendor of the historic Baroque architecture left visitors in awe.)",
+      "sentence2": "Im Herbst erstrahlt die Natur in all ihrer goldenen Pracht. (In autumn, nature shines in all its golden magnificence.)"
     },
     {
       "language": "Japanese",
-      "word": "shukaku",
-      "meaning": "Harvesting or gathering in mature crops; also the yield and fruits of diligent cultivation.",
+      "word": "yuubi",
+      "meaning": "gracefulness, elegance, or refined beauty",
       "type": "Noun",
-      "type_in_language": "Meishi",
-      "phonetic": "[ɕɯːkaꜜkɯ]",
-      "sentence1": "Aki no shukaku o iwau matsuri de mura wa yorokobi ni afureta. (The village overflowed with joy during the festival celebrating the autumn harvest.)",
-      "sentence2": "Kotoshi no kome no shukaku wa subarashiku, minna ga egao ni natta. (This year's rice harvest was wonderful, and everyone broke into smiles.)"
+      "type_in_language": "meishi",
+      "phonetic": "[juːbi]",
+      "sentence1": "Kono choukoku ni wa dokutoku no yuubi ga kanjirareru. (A unique gracefulness can be felt in this sculpture.)",
+      "sentence2": "Dentsou no mai wa nihon no yuubi o hyougen shiteiru. (The traditional dance expresses Japanese elegant beauty.)"
     },
     {
       "language": "Italian",
-      "word": "letizia",
-      "meaning": "A deep, radiant gladness, joy, or festive serenity.",
+      "word": "venustà",
+      "meaning": "charm, loveliness, or graceful beauty",
       "type": "Noun",
-      "type_in_language": "Sostantivo",
-      "phonetic": "[leˈtit.tsja]",
-      "sentence1": "I vignaioli brindavano con letizia mentre pigiavano i grappoli maturi. (The winemakers toasted with gladness while pressing the ripe grape clusters.)",
-      "sentence2": "La letizia dell'autunno si rifletteva sulle tavole colme di pane e castagne. (The joy of autumn was reflected across tables laden with bread and chestnuts.)",
-      "script": "Latin"
+      "type_in_language": "sostantivo",
+      "phonetic": "[venusˈta]",
+      "sentence1": "La venustà di quel paesaggio toscano ha ispirato innumerevoli pittori. (The loveliness of that Tuscan landscape has inspired countless painters.)",
+      "sentence2": "Si fermò ad ammirare la venustà delle statue marmoree nel museo. (He stopped to admire the graceful beauty of the marble statues in the museum.)"
     },
     {
       "language": "Chinese",
-      "word": "qiushou",
-      "meaning": "The autumn harvest; the seasonal reaping of crops and celebration of grain collection.",
-      "type": "Noun",
-      "type_in_language": "Mingci",
-      "phonetic": "[tɕʰjoʊ̯˥ ʂoʊ̯˥]",
-      "sentence1": "Qiushou shijie, nongmin men zai tiandi li changzhe ge shouge daogu. (During the autumn harvest season, farmers sang songs in the fields while reaping rice.)",
-      "sentence2": "Yinian yidu de qiushou gei xiangcun dailai le wuqun de huanxiao. (The annual autumn harvest brought endless laughter and joy to the village.)"
+      "word": "qīngxīn",
+      "meaning": "fresh, pure, and delicately beautiful",
+      "type": "Adjective",
+      "type_in_language": "xíngróngcí",
+      "phonetic": "[tɕʰíŋ.ɕín]",
+      "sentence1": "Zhè fu huà de yánsè fēicháng qīngxīn, gěi rén yizǒng měilì de gǎnjué. (The colors of this painting are very fresh and pure, giving people a beautiful feeling.)",
+      "sentence2": "Tā xǐhuān qīngxīn yōuyǎ de yìshù fēnggé. (She likes a fresh and elegant artistic style.)"
     },
     {
       "language": "Korean",
-      "word": "pungnyeon",
-      "meaning": "A bumper year; an abundant harvest year overflowing with produce and celebration.",
+      "word": "cham-mat",
+      "meaning": "true flavor, deep artistic resonance, or genuine aesthetic appreciation",
       "type": "Noun",
-      "type_in_language": "Myeongsa",
-      "phonetic": "[pʰuŋnjʌn]",
-      "sentence1": "Deulpanui hwanggeumbit bakkul boneun nongbudeureun pungnyeoneul yegamhago gippeohada. (Seeing the golden fields, the farmers foresaw a bumper harvest and rejoiced.)",
-      "sentence2": "Pungnyeoneul chukhahagi wihae maeul saramdeuri moyeo pungmulnorireul jeulgida. (To celebrate the year of abundance, the villagers gathered to enjoy traditional celebratory drumming.)"
+      "type_in_language": "myeongsa",
+      "phonetic": "[tɕʰammat]",
+      "sentence1": "I misul-gwan-eun hanguk jeontong yesul-ui cham-mat-eul jal boyeojunda. (This art museum brilliantly shows the true aesthetic depth of traditional Korean art.)",
+      "sentence2": "Punggyeong-hwa-ui cham-mat-eun gapeun gungjeong-boda jayon-ui sunsuham-e isseo. (The true beauty of landscape painting lies in the purity of nature.)"
     },
     {
       "language": "Khmer",
-      "word": "omnor",
-      "meaning": "Joy, gladness, rejoicing, and thankful celebration.",
+      "word": "su-pea-leak",
+      "meaning": "grace, elegance, or refined artistic beauty",
       "type": "Noun",
-      "type_in_language": "Neam",
-      "phonetic": "[ʔɑmˈnɑː]",
-      "sentence1": "Neak srok mean omnor chea khlang pel chrot srov ban phol chroeun. (The villagers experienced immense joy when they harvested plenty of rice.)",
-      "sentence2": "Pithi chlang phol srov trov ban thveu laeng doy krup knea phenh doy omnor. (The rice crop celebration ceremony was held with everyone filled with gladness.)"
+      "type_in_language": "kanam",
+      "phonetic": "[supealɛːk]",
+      "sentence1": "Ka-poum rom preah lean ban banh-jenh su-pea-leak sam-nang robos silp-pa-kar. (The classical royal dance performance showcased the elegance and artistry of the performers.)",
+      "sentence2": "Kom-nit silp-pa nis mean su-pea-leak ying khlāng. (This work of art possesses profound elegance.)"
     },
     {
       "language": "Afrikaans",
-      "word": "oes",
-      "meaning": "The harvest; the yield or process of gathering in mature crops from the land.",
+      "word": "luister",
+      "meaning": "splendor, brilliance, or majestic beauty",
       "type": "Noun",
-      "type_in_language": "Selfstandige naamwoord",
-      "phonetic": "[us]",
-      "sentence1": "Die boere het die ryk oes van koring met groot dankbaarheid ingesamel. (The farmers gathered the rich harvest of wheat with great thankfulness.)",
-      "sentence2": "Na maande se harde werk het die hele gemeenskap die suksesvolle oes gevier. (After months of hard work, the whole community celebrated the successful harvest.)",
-      "script": "Latin"
+      "type_in_language": "selfstandige naamwoord",
+      "phonetic": "[ˈlœystər]",
+      "sentence1": "Die kunstenaars het die landskap in al sy luister op doek vasgelê. (The artists captured the landscape in all its splendor on canvas.)",
+      "sentence2": "Hierdie historiese gebou straal 'n tydlose luister uit. (This historic building radiates a timeless majestic beauty.)"
     }
   ]
 }
